@@ -2,6 +2,14 @@
 
 Salar Rahnama · 15 December 2026 · [فارسی](report_FA.md)
 
+## CP07 · Final research release
+
+The study started with 2,251 rows in the bounded window. Removing 377 non-traded dates left 1,874 observations. Four series contributed 1,730 usable supervised samples, of which 1,708 belonged to eligible stocks. The team evaluated each stock separately. The experiment logs contain 183 supervised trials and 18 benchmark trials. All 201 finished.
+
+Mean test accuracy was 67.94% across the three selected classifiers. Mean test return MAE was 1.9170 percentage points. The mean reduction of 22.16% uses a separate zero-return denominator per stock. The exceptions below show how changing the benchmark changes the interpretation. No statistical significance or trading profit was established.
+
+The [final verification record](checkpoints/CP07-report.md) covers the academic materials, controls and tests. The private reports and presentation kit require the prepared research machine. The public [release notes](RELEASE_NOTES.md) summarize scope and availability.
+
 ## CP05–CP06 · Reading the evidence in the dashboard
 
 After independent review of CP04, we built a local bilingual dashboard around the frozen December 14 snapshot. The [FastAPI service](checkpoints/CP05-report.md) verifies file hashes and model provenance. A [React interface](checkpoints/CP06-report.md) presents four stock histories, three independent model evaluations, 18 features, 201 validation experiments and 76 figures. The research inputs and results remain unchanged.

@@ -33,3 +33,6 @@ playwright-report/
 test-results/
 screenshots/
 *.tsbuildinfo
+
+# Private CP07 reports, slides and offline backup
+deliverables/

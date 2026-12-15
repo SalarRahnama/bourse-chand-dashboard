@@ -1,10 +1,20 @@
 # Bourse Chand (بورس چند؟)
 
-**Salar Rahnama** · Iranian equities research · CP00–CP06 complete · Awaiting independent dashboard review
+**Salar Rahnama** · Iranian equities research · v0.1.0 · CP00–CP07 complete
+
+[Release notes](docs/RELEASE_NOTES.md) · [Qualification](docs/checkpoints/CP07-report.md) · [راهنمای نمایش](docs/DEMO_GUIDE.md) · [Changelog](CHANGELOG.md)
 
 [English report](docs/report_EN.md) · [گزارش فارسی](docs/report_FA.md) · [Executed notebook](notebooks/01_acquisition_eda.ipynb) · [Feature definitions](docs/checkpoints/CP03-report.md)
 
 Bourse Chand studies whether information available at the close can improve on naïve forecasts of the next observed traded session. The project covers ordinary shares on the Tehran Stock Exchange and Iran Fara Bourse. Each eligible stock has separate models for upward versus non-upward movement and for the simple return used to reconstruct its next official closing price.
+
+The three selected classifiers averaged **67.94% test accuracy** and **0.6495 macro F1**. The return models averaged **1.9170 percentage points of absolute error** and reduced error by **22.16%** on average relative to zero return. A persistence rule still won in two comparisons below. These are historical measurements for three shares.
+
+## Architecture
+
+The offline research pipeline produced versioned CSV and JSON files, checksums and figures. The FastAPI service validates these against the frozen snapshot and serves the production React application on loopback. ECharts displays time in trading order. The last trade closes each candle. A separate series shows the official close, and a single marker represents its next-session estimate. The dashboard neither contacts the exchange nor loads model weights.
+
+The release includes source code and public research documentation. On the prepared computer, the private `deliverables/` directory holds both 16-page reports, two 15-slide presentations, Persian speaking notes, 40 technical questions, a demonstration kit and the recovery archive. See the [API contract](docs/checkpoints/CP05-report.md) and [dashboard walkthrough](docs/checkpoints/CP06-report.md).
 
 ## Open the offline dashboard
 
@@ -141,7 +151,8 @@ The 18 trailing predictors use price, variability and volume. Partitions are seq
 4. [CP03](docs/checkpoints/CP03-report.md) prepares causal features and protected chronological partitions.
 5. [CP04](docs/checkpoints/CP04-report.md) compares six supervised families and six baselines per eligible stock.
 6. [CP05](docs/checkpoints/CP05-report.md) serves verified historical evidence and model outputs through a read-only API.
-7. [CP06](docs/checkpoints/CP06-report.md) provides the English and Persian research dashboard. Work stops here for independent review.
+7. [CP06](docs/checkpoints/CP06-report.md) provides the English and Persian research dashboard.
+8. [CP07](docs/checkpoints/CP07-report.md) completes academic reporting, offline demonstration checks and release qualification.
 
 Reference-price changes, variable gaps, class scarcity, source revisions and short listing histories limit interpretation. These selected stocks cannot represent the entire market. Descriptive summaries include protected periods. Preserve their separation during later research.
 
