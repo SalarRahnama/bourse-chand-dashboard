@@ -1,0 +1,74 @@
+{
+  "features": [
+    "ret_1",
+    "ret_3",
+    "ret_5",
+    "ret_10",
+    "sma_gap_5",
+    "sma_gap_10",
+    "sma_gap_20",
+    "rsi_14",
+    "macd",
+    "macd_signal",
+    "vol_20",
+    "atr_14",
+    "log_volume_change",
+    "relative_volume",
+    "range",
+    "body",
+    "open_gap",
+    "last_gap"
+  ],
+  "observations": 612,
+  "warmup": 33,
+  "labeled": 578,
+  "usable": 576,
+  "inference": "2026-12-14",
+  "purged": [
+    "2025-10-05",
+    "2026-06-14"
+  ],
+  "partitions": {
+    "train": {
+      "samples": 345,
+      "start": "2024-01-31",
+      "end": "2025-10-04",
+      "last_target": "2025-10-05",
+      "classes": {
+        "-1": 168,
+        "0": 19,
+        "1": 158
+      }
+    },
+    "validation": {
+      "samples": 115,
+      "start": "2025-10-06",
+      "end": "2026-06-13",
+      "last_target": "2026-06-14",
+      "classes": {
+        "-1": 38,
+        "0": 0,
+        "1": 77
+      }
+    },
+    "test": {
+      "samples": 116,
+      "start": "2026-06-15",
+      "end": "2026-12-13",
+      "last_target": "2026-12-14",
+      "classes": {
+        "-1": 50,
+        "0": 0,
+        "1": 66
+      }
+    }
+  },
+  "clean_sha256": "d87491393fe70d5f25e9527ee0915cd95a4cb0efab584e556ea844bac5f37f4f",
+  "sha256": {
+    "history": "37ff98be3c31c5accc08d72e3549171ed0de6e33fd331602caa9710199b51b1b",
+    "inference": "4396379fae1e0461b16594cf984866e926fe98dac7e4d03deb0ce5ca6ab86dce",
+    "train": "658c1fe98db900603ff9c3fc0617b106ca995433780bc212edfc0821c4454222",
+    "validation": "ff219555b10d41db6d18a492af24fea0b61eb06d327b7a4ab71013d07b86960b",
+    "test": "41d2f7ff0ec2da6f297b11cc3bb365a965a404f0bfbf7c81e9db1de996abda38"
+  }
+}

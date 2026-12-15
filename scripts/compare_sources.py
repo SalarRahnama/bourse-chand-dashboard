@@ -1,6 +1,8 @@
 """Optional live integration probe. Install the two wrappers in a separate venv."""
 import sys
+from unittest.mock import patch
 import pandas as pd
+import requests
 from src.data_loader import SYMBOLS, replay
 
 
@@ -12,8 +14,18 @@ def compare(symbol, provider):
         columns = ["date", "adjClose", "close"]
     else:
         import finpy_tse
-        data = getattr(finpy_tse, provider)(stock=symbol, ignore_date=True,
-                                            adjust_price=True, double_date=True)
+        # This wrapper otherwise makes unbounded synchronous HTTP calls.
+        original = requests.get
+
+        def bounded(*args, **kwargs):
+            kwargs.setdefault("timeout", (6, 15))
+            return original(*args, **kwargs)
+
+        with patch.object(requests, "get", bounded):
+            data = getattr(finpy_tse, provider)(stock=symbol, ignore_date=True,
+                                                adjust_price=True, double_date=True)
+        if data is None:
+            raise RuntimeError(f"No response from {provider} for {symbol}")
         columns = ["Date", "Final", "Close"]
     actual = data[columns].copy()
     actual.columns = ["date", "close", "last"]
