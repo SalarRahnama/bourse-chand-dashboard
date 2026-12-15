@@ -1,10 +1,25 @@
 # Bourse Chand (بورس چند؟)
 
-**Salar Rahnama** · Iranian equities research · CP00–CP04 complete · Independent review pending
+**Salar Rahnama** · Iranian equities research · CP00–CP06 complete · Awaiting independent dashboard review
 
 [English report](docs/report_EN.md) · [گزارش فارسی](docs/report_FA.md) · [Executed notebook](notebooks/01_acquisition_eda.ipynb) · [Feature definitions](docs/checkpoints/CP03-report.md)
 
 Bourse Chand studies whether information available at the close can improve on naïve forecasts of the next observed traded session. The project covers ordinary shares on the Tehran Stock Exchange and Iran Fara Bourse. Each eligible stock has separate models for upward versus non-upward movement and for the simple return used to reconstruct its next official closing price.
+
+## Open the offline dashboard
+
+On the prepared Windows machine, run the following from the project root.
+
+```powershell
+Set-Location E:\Bourse_Chand
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\start.ps1
+```
+
+Open [Bourse Chand](http://127.0.0.1:8000). Stop the foreground server with Ctrl+C. Use `-Port 8001` for another local port or `-Build` to rebuild after source changes. The script checks Python dependencies and the December 14 snapshot before serving the app. It builds the frontend if needed. No internet connection is required after installation.
+
+**The public clone alone cannot serve the dashboard.** The qualified machine also holds private processed CSVs, forecast JSON, prediction CSVs and CP04 PNGs. Keep these with their original manifests. Restore missing inputs from the approved snapshot. Running the pipeline again would change the evidence.
+
+Start with شپنا in Stock Overview. Use the symbol menu to explore فملی، فولاد or فنقره. AI Forecast separates the next-session estimate from historical observations. Model Laboratory compares validation selections with test leaders and simple benchmarks. Research explains ten stages and provides the original figures. The short history of فنقره supports exploration only.
 
 ## CP04 results
 
@@ -47,6 +62,19 @@ python -m pytest -q
 ```
 
 The Windows lock records the full installed dependency set. On other platforms use requirements.txt without the Windows constraints. The pipeline uses requests, pandas, NumPy, Matplotlib, seaborn, Jupyter and pytest. CPU modeling uses scikit-learn, XGBoost, SciPy, threadpoolctl and joblib.
+
+### Frontend installation and manual startup
+
+With the Python environment activated and the approved snapshot present, install the locked frontend dependencies once. Tested with Node 24.12.0 and npm 11.6.2.
+
+```powershell
+npm.cmd --prefix frontend ci
+npm.cmd --prefix frontend run build
+python -m backend.services
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+Run the last command after verification succeeds. FastAPI serves both the API and the built React app on loopback. Keep this unauthenticated service local. In a second terminal, run `npm.cmd --prefix frontend run lint` and `npm.cmd --prefix frontend run test:browser` with Chrome installed. Browser tests save private captures under `screenshots/`. For development, `npm.cmd --prefix frontend run dev` proxies API requests to port 8000.
 
 ## Reproduce CP04 offline
 
@@ -93,13 +121,16 @@ The 18 trailing predictors use price, variability and volume. Partitions are seq
 
 |Path|Contents|
 |---|---|
+|backend/|FastAPI routes, Pydantic contracts, snapshot checks and API tests|
+|frontend/|React, TypeScript, ECharts, bundled fonts, CSS and Playwright checks|
+|start.ps1|Offline verification and single-server startup|
 |src/|Acquisition, validation, predictors, targets and plotting|
 |scripts/|EDA, full pipeline, artifact verification and optional live comparisons|
 |tests/|Network-independent fixtures and leakage checks|
 |data/raw/ and data/processed/|Local snapshots, cleaned data, full diagnostic history, partitions and inference rows|
 |results/metrics/|Per-symbol provenance, hashes, cleaning logs and partition boundaries|
-|results/figures/|Ten 300 DPI diagnostics per symbol|
-|notebooks/|Executed acquisition, exploration and preprocessing walkthrough|
+|results/figures/|Ten diagnostics per stock and twelve additional private figures per evaluated stock|
+|notebooks/|Executed acquisition, exploration, preprocessing and modeling walkthroughs|
 |docs/|Research reports and checkpoint evidence|
 
 ## Roadmap and limits
@@ -108,7 +139,9 @@ The 18 trailing predictors use price, variability and volume. Partitions are seq
 2. [CP01](docs/checkpoints/CP01-report.md) verifies sources and preserves evidence.
 3. [CP02](docs/checkpoints/CP02-report.md) validates and explores observed sessions.
 4. [CP03](docs/checkpoints/CP03-report.md) prepares causal features and protected chronological partitions.
-5. [CP04](docs/checkpoints/CP04-report.md) compares six supervised families and six baselines per eligible stock. **Paused for independent review** before FastAPI or React work.
+5. [CP04](docs/checkpoints/CP04-report.md) compares six supervised families and six baselines per eligible stock.
+6. [CP05](docs/checkpoints/CP05-report.md) serves verified historical evidence and model outputs through a read-only API.
+7. [CP06](docs/checkpoints/CP06-report.md) provides the English and Persian research dashboard. Work stops here for independent review.
 
 Reference-price changes, variable gaps, class scarcity, source revisions and short listing histories limit interpretation. These selected stocks cannot represent the entire market. Descriptive summaries include protected periods. Preserve their separation during later research.
 

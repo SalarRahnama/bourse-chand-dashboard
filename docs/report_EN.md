@@ -2,6 +2,16 @@
 
 Salar Rahnama · 15 December 2026 · [فارسی](report_FA.md)
 
+## CP05–CP06 · Reading the evidence in the dashboard
+
+After independent review of CP04, we built a local bilingual dashboard around the frozen December 14 snapshot. The [FastAPI service](checkpoints/CP05-report.md) verifies file hashes and model provenance. A [React interface](checkpoints/CP06-report.md) presents four stock histories, three independent model evaluations, 18 features, 201 validation experiments and 76 figures. The research inputs and results remain unchanged.
+
+Start with شپنا and compare the last trade, which closes each candle, with the separate official closing price in rials. An amber marker identifies the next observed trading session’s estimated official close. The direction probabilities are uncalibrated. The model laboratory separates historical evaluation from full-history inference and compares each selection with the best observed test score. فنقره retains its history and displays the reason a forecast is unavailable.
+
+Across the three evaluated stocks, mean test accuracy was 67.94% and macro F1 was 0.6495. Return MAE fell by an average of 22.16% against the zero-return benchmark. Those descriptive averages conceal the persistence wins on فولاد and شپنا discussed below.
+
+The [Windows guide](../README.md) covers installation and offline startup. All 48 Python tests and five Chrome scenarios passed, including Persian tablet navigation and the comparison of displayed forecasts with private source files. The earlier sections below record each research stage at the time it was completed.
+
 ## CP04 · Can models improve on persistence?
 
 **The answer depends on the stock and the measure.** The chosen classifiers exceeded last-direction persistence on two of three shares. The chosen return models beat the zero-return forecast on all three. On شپنا, repeating the previous return achieved the lowest test return MAE. These are measurements from a single chronological split.

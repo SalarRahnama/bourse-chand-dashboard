@@ -1,0 +1,583 @@
+.page .heading > h2 {
+  font-size: 21px;
+}
+.textBtn {
+  color: var(--teal);
+  font-weight: 550;
+  font-size: 13px;
+}
+.textBtn:hover {
+  text-decoration: underline;
+}
+.page .panel h3 + .muted,
+.page .panel .muted {
+  margin: 12px 0;
+}
+.info,
+.warning,
+.strip {
+  font-size: 13px;
+  background: var(--sub);
+  padding: 13px 17px;
+  border-radius: 8px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.info svg,
+.warning svg,
+.strip svg {
+  display: inline-block;
+  vertical-align: middle;
+  margin-inline-end: 7px;
+  color: var(--blue);
+}
+.warning,
+.warning svg,
+.info strong {
+  color: var(--gold);
+}
+.page .panelPad > .info {
+  margin-top: 14px;
+}
+.strip {
+  display: block;
+}
+.forecastQuotes {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin: 9px 0 15px;
+}
+.forecastQuotes .estimate > div {
+  font-size: 32px;
+}
+.forecastQuotes .estimate .change {
+  margin-inline-start: 8px;
+}
+.projection {
+  width: 100%;
+  margin-inline: auto;
+  max-width: 750px;
+}
+.projection svg {
+  width: 100%;
+}
+.projection .legends {
+  justify-content: center;
+  padding-top: 9px;
+}
+.prediction.twocol {
+  grid-template-columns: 1.7fr 1fr;
+}
+.prediction .gauge {
+  width: min(252px, 88%);
+  margin: 23px auto;
+}
+.prediction .gauge strong {
+  font-size: 35px;
+}
+.prediction .panelPad > p.muted {
+  margin: 26px 0 0;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+.modelStats,
+.stats,
+.scorecard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.modelStats {
+  justify-content: space-between;
+  margin: 22px 0;
+}
+.modelStats .metric strong {
+  font-size: 18px;
+}
+.shortage.large {
+  max-width: 690px;
+  margin: 12px auto;
+  width: 100%;
+  padding: 38px;
+}
+.shortage {
+  padding: 21px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 13px;
+}
+.shortage p {
+  color: var(--muted);
+  font-size: 14px;
+}
+.badgeIcon {
+  background: color-mix(in srgb, var(--gold) 12%, transparent);
+  color: var(--gold);
+  padding: 12px;
+  width: fit-content;
+  border-radius: 9px;
+}
+.badgeIcon svg {
+  width: 25px;
+  height: 25px;
+}
+.counts {
+  padding: 9px 17px;
+  border-radius: 9px;
+  background: var(--sub);
+}
+.counts .row:first-child b {
+  color: var(--muted);
+  font-weight: 400;
+}
+.counts .row:not(:first-child) b {
+  color: var(--gold);
+}
+.scorecard,
+.stats {
+  padding: 19px 0;
+}
+.stats .metric,
+.scorecard .metric,
+.selected {
+  padding: 0 22px;
+  flex: 1;
+}
+.stats .metric + .metric,
+.scorecard .metric {
+  border-inline-start: 1px solid var(--line);
+}
+.scorecard .metric:last-child {
+  flex: 1.35;
+}
+.scorecard .metric strong {
+  font-size: 20px;
+}
+.selected {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--teal);
+  flex: 1.3;
+}
+.selected svg {
+  width: 28px;
+  height: 28px;
+}
+.selected strong {
+  display: block;
+  font-size: 18px;
+}
+.labnav {
+  border-bottom: 1px solid var(--line);
+  margin-top: -6px;
+}
+.labnav .tabs {
+  gap: 20px;
+}
+.labnav .tabs button {
+  border-radius: 0;
+  padding: 8px 0 11px;
+  border-bottom: 2px solid transparent;
+}
+.labnav .tabs button[aria-pressed='true'] {
+  background: none;
+  border-color: var(--teal);
+}
+.page > .heading .tabs,
+.padTable .tabs {
+  background: var(--header);
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.page > .heading .tabs button,
+.padTable .tabs button {
+  padding: 4px 14px;
+  min-height: 28px;
+}
+.padTable > .heading {
+  padding: 13px 20px;
+}
+.scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  white-space: nowrap;
+}
+th,
+td {
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+  padding: 11px 20px;
+  border-top: 1px solid var(--line);
+}
+th {
+  color: var(--muted);
+  font-size: 12px;
+  background: var(--sub);
+  font-weight: 540;
+}
+td:first-child,
+th:first-child {
+  text-align: start;
+}
+td button {
+  font-weight: 520;
+  font-size: 13px;
+}
+.board tr {
+  cursor: pointer;
+}
+.board tr.chosen {
+  background: color-mix(in srgb, var(--teal) 6%, transparent);
+}
+.board tr:hover {
+  background: var(--sub);
+}
+.board button svg {
+  width: 15px;
+  color: var(--muted);
+}
+.board button .lucide-award {
+  color: var(--gold);
+  width: 18px;
+}
+.board button small {
+  font-size: 11px;
+  border-radius: 4px;
+  background: var(--sub);
+  padding: 2px 6px;
+}
+td.em,
+.winner,
+th.em,
+.board tr.chosen button,
+.steps button[aria-pressed='true'] {
+  color: var(--teal);
+}
+td.em {
+  font-weight: 620;
+}
+td.parameter {
+  white-space: normal;
+  max-width: 480px;
+  text-align: start;
+  font:
+    12px/1.6 Consolas,
+    monospace;
+}
+.paramLine {
+  padding: 13px 21px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+.paramLine bdi,
+.definition bdi {
+  font:
+    12px/1.6 Consolas,
+    monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.paramLine svg {
+  color: var(--teal);
+}
+.miniBar,
+.hBar {
+  background: var(--line);
+  border-radius: 3px;
+  height: 6px;
+  display: inline-block;
+  width: clamp(35px, 8vw, 130px);
+  margin-inline-end: 15px;
+  vertical-align: middle;
+}
+.miniBar i,
+.hBar i {
+  background: var(--teal);
+  border-radius: 3px;
+  display: block;
+  height: 100%;
+}
+.labgrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 17px;
+}
+.matrix {
+  display: grid;
+  grid-template-columns: 0.6fr 1fr 1fr;
+  gap: 6px;
+  text-align: center;
+  align-items: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+.matrix b {
+  padding: 8px;
+  color: var(--blue);
+  background: var(--sub);
+  border-radius: 5px;
+  font-size: 19px;
+}
+.matrix .hit {
+  color: var(--teal);
+  background: var(--tint);
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.gallery button {
+  padding: 12px;
+  background: var(--sub);
+  border: 1px solid var(--line);
+  justify-content: flex-start;
+  font-size: 13px;
+  border-radius: 7px;
+}
+.gallery button:hover {
+  border-color: var(--teal);
+}
+.gallery svg:first-child {
+  color: var(--blue);
+}
+.gallery svg:last-child,
+.steps svg {
+  margin-inline-start: auto;
+  width: 15px;
+}
+dialog {
+  max-width: min(1120px, 94vw);
+  padding: 15px;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+dialog img {
+  max-width: 100%;
+  max-height: 75vh;
+  display: block;
+  margin: 10px auto 0;
+}
+dialog::backdrop {
+  background: #040b15bb;
+}
+.compare .plot {
+  height: 320px;
+  min-height: 250px;
+}
+.compare .legends {
+  padding: 15px 0 0;
+}
+.importance {
+  display: grid;
+  grid-template-columns: 1fr 0.65fr 82px;
+  align-items: center;
+  gap: 20px;
+  padding: 13px 0;
+  border-top: 1px solid var(--line);
+}
+.importance .hBar {
+  width: 100%;
+  height: 9px;
+}
+.importance small,
+.definition small {
+  display: block;
+}
+.importance bdi {
+  color: var(--teal);
+  text-align: end;
+}
+select {
+  background: var(--sub);
+  border: 1px solid var(--strong);
+  border-radius: 6px;
+  padding: 7px;
+}
+.stats .metric {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 4px;
+}
+.stats .metric > div {
+  margin: 0;
+}
+.stats .metric strong {
+  font-size: 27px;
+  color: var(--teal);
+}
+.researchGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.65fr 1.25fr;
+  gap: 16px;
+  align-items: start;
+}
+.steps {
+  padding: 17px 12px;
+}
+.steps h3 {
+  margin: 0 10px 12px;
+}
+.steps button {
+  width: 100%;
+  text-align: start;
+  justify-content: flex-start;
+  padding: 9px 10px;
+  gap: 13px;
+  font-size: 13px;
+  font-weight: 520;
+  border-radius: 6px;
+}
+.steps button[aria-pressed='true'] {
+  background: var(--tint);
+}
+.steps bdi {
+  font-size: 12px;
+  color: var(--muted);
+}
+.steps svg {
+  color: var(--muted);
+}
+.method > small {
+  color: var(--teal);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+.method h2 {
+  margin: 12px 0 8px;
+}
+.method.panel {
+  min-height: 438px;
+  display: flex;
+  flex-direction: column;
+}
+.method p,
+.findings p {
+  color: var(--muted);
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+.method .textBtn {
+  margin-top: auto;
+  align-self: start;
+  padding-top: 22px;
+}
+.method :is(th, td) {
+  padding: 10px 7px;
+  font-size: 12px;
+}
+.definition {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.definition small {
+  margin-top: 5px;
+}
+.findings .row b {
+  color: var(--teal);
+  font-size: 16px;
+}
+.findings h3 {
+  margin-bottom: 14px;
+}
+.findings p {
+  font-size: 13px;
+  margin: 13px 0 0;
+}
+@media (max-width: 1110px) {
+  .researchGrid {
+    grid-template-columns: 1fr 2fr;
+  }
+  .findings {
+    grid-column: 1/-1;
+  }
+  .scorecard .metric,
+  .stats .metric,
+  .selected {
+    padding-inline: 13px;
+  }
+  .scorecard .metric strong,
+  .selected strong {
+    font-size: 16px;
+  }
+  .prediction.twocol {
+    grid-template-columns: 1.3fr 1fr;
+  }
+  .forecastQuotes {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  th,
+  td {
+    padding: 10px;
+  }
+  .modelStats .metric {
+    flex: 1 0 28%;
+  }
+}
+@media (max-width: 780px) {
+  .researchGrid,
+  .prediction.twocol,
+  .labgrid {
+    grid-template-columns: 1fr;
+  }
+  .method.panel {
+    min-height: 0;
+  }
+  .stats .metric,
+  .scorecard .metric,
+  .scorecard .metric:last-child,
+  .selected {
+    flex: 1 0 42%;
+    border: none;
+  }
+  .modelStats .metric {
+    flex: 1 0 45%;
+  }
+  .importance {
+    grid-template-columns: 1fr 70px;
+    gap: 8px;
+  }
+  .importance .hBar {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .page .heading > h2 {
+    font-size: 18px;
+  }
+  .padTable > .heading {
+    padding: 12px;
+  }
+  .labnav .tabs {
+    gap: 10px;
+  }
+  .miniBar {
+    display: none;
+  }
+  .shortage.large {
+    padding: 20px;
+  }
+  .steps button {
+    padding-block: 6px;
+  }
+  .forecastQuotes .estimate > div {
+    font-size: 25px;
+  }
+}
