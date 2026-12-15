@@ -1,0 +1,50 @@
+{
+  "symbol": "فولاد",
+  "instrument_id": "46348559193224090",
+  "identity": {
+    "instrumentID": "IRO1FOLD0001",
+    "cIsin": "IRO1FOLD0009",
+    "lVal30": "فولاد مباركه اصفهان",
+    "flow": 1,
+    "flowTitle": "بازار بورس",
+    "cgrValCotTitle": "بازار اول (تابلوی اصلی) بورس",
+    "yVal": "300",
+    "adjustment_records_all_dates": 23
+  },
+  "provider": "TSETMC",
+  "files": {
+    "search.json": {
+      "source": "https://cdn.tsetmc.com/api/Instrument/GetInstrumentSearch/فولاد",
+      "sha256": "3f9678f61ec192d1e23f5aacbfae76f67ecc57b055e1585c13b34842c6039e40",
+      "bytes": 16225,
+      "retrieved_utc": "2026-12-15T08:05:37.466935+00:00"
+    },
+    "identity.json": {
+      "source": "https://cdn.tsetmc.com/api/Instrument/GetInstrumentInfo/46348559193224090",
+      "sha256": "dbc5f4221b92290bb81a76ccba91e818ff82cc85db82c135d611fc97b94e54d4",
+      "bytes": 987,
+      "retrieved_utc": "2026-12-15T08:05:37.960793+00:00"
+    },
+    "daily.json": {
+      "source": "https://cdn.tsetmc.com/api/ClosingPrice/GetClosingPriceDailyList/46348559193224090/0",
+      "sha256": "fbc72416822518e92a6fd1e82c1eeb436252f102f050e493d056273d47b286cc",
+      "bytes": 1511694,
+      "retrieved_utc": "2026-12-15T08:05:38.535087+00:00"
+    },
+    "adjustments.json": {
+      "source": "https://cdn.tsetmc.com/api/ClosingPrice/GetPriceAdjustList/46348559193224090",
+      "sha256": "29d25461c61306fc716e44dedb0e98200cf1159de4f17eeb18667741df6263ae",
+      "bytes": 3173,
+      "retrieved_utc": "2026-12-15T08:05:38.614804+00:00"
+    }
+  },
+  "snapshot": "20261215T080537066104Z",
+  "cutoff_tehran": "2026-12-14",
+  "source_rows": 4703,
+  "raw_rows": 719,
+  "start": "2023-12-16",
+  "end": "2026-12-14",
+  "missing_fields": [],
+  "adjustment": "none; raw pClosing in IRR; pDrCotVal is last trade",
+  "extract_sha256": "6b4586197da89b957105d8e58a8e9e276d25a1258f64aa23a227f99fe9db4727"
+}

@@ -1,0 +1,50 @@
+{
+  "symbol": "فملی",
+  "instrument_id": "35425587644337450",
+  "identity": {
+    "instrumentID": "IRO1MSMI0001",
+    "cIsin": "IRO1MSMI0000",
+    "lVal30": "ملي‌ صنايع‌ مس‌ ايران‌",
+    "flow": 1,
+    "flowTitle": "بازار بورس",
+    "cgrValCotTitle": "بازار اول (تابلوی اصلی) بورس",
+    "yVal": "300",
+    "adjustment_records_all_dates": 24
+  },
+  "provider": "TSETMC",
+  "files": {
+    "search.json": {
+      "source": "https://cdn.tsetmc.com/api/Instrument/GetInstrumentSearch/فملی",
+      "sha256": "54757d0441196906775d9652a0bbcea88e1fc20b14fc5ec9fdbfa5e51f5a0259",
+      "bytes": 15883,
+      "retrieved_utc": "2026-12-15T08:05:39.073099+00:00"
+    },
+    "identity.json": {
+      "source": "https://cdn.tsetmc.com/api/Instrument/GetInstrumentInfo/35425587644337450",
+      "sha256": "02d2246874c2f0023c166a3c02620e149e11c271fe292d01d7c8a30fc66c458e",
+      "bytes": 999,
+      "retrieved_utc": "2026-12-15T08:05:39.146314+00:00"
+    },
+    "daily.json": {
+      "source": "https://cdn.tsetmc.com/api/ClosingPrice/GetClosingPriceDailyList/35425587644337450/0",
+      "sha256": "2a305b26ac87e0d01da0ff3eb4a99b9180cb0ec273176020ea2314800b19b6ca",
+      "bytes": 1516886,
+      "retrieved_utc": "2026-12-15T08:05:39.512578+00:00"
+    },
+    "adjustments.json": {
+      "source": "https://cdn.tsetmc.com/api/ClosingPrice/GetPriceAdjustList/35425587644337450",
+      "sha256": "5689d318a023dcf02ad9ab381786895a4e54c9968c488470b51b0c6fb66b75db",
+      "bytes": 3314,
+      "retrieved_utc": "2026-12-15T08:05:39.578199+00:00"
+    }
+  },
+  "snapshot": "20261215T080538679839Z",
+  "cutoff_tehran": "2026-12-14",
+  "source_rows": 4717,
+  "raw_rows": 719,
+  "start": "2023-12-16",
+  "end": "2026-12-14",
+  "missing_fields": [],
+  "adjustment": "none; raw pClosing in IRR; pDrCotVal is last trade",
+  "extract_sha256": "75f3b0e3c85864ee207b4e5001cfe8e3d86e25e39a79831651185dc2e1056b28"
+}

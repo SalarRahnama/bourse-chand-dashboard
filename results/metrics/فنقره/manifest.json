@@ -1,0 +1,50 @@
+{
+  "symbol": "فنقره",
+  "instrument_id": "35026822153186010",
+  "identity": {
+    "instrumentID": "IRO3NGRE0001",
+    "cIsin": "IRO3NGRE0000",
+    "lVal30": "ذوب گران رنگين فلز",
+    "flow": 2,
+    "flowTitle": "بازار فرابورس",
+    "cgrValCotTitle": "بازار دوم فرابورس",
+    "yVal": "303",
+    "adjustment_records_all_dates": 0
+  },
+  "provider": "TSETMC",
+  "files": {
+    "search.json": {
+      "source": "https://cdn.tsetmc.com/api/Instrument/GetInstrumentSearch/فنقره",
+      "sha256": "ddfffacb38675112a479088237e48f2f1e8627e13419e393173e9d26e3ba06b1",
+      "bytes": 10200,
+      "retrieved_utc": "2026-12-15T08:05:36.786832+00:00"
+    },
+    "identity.json": {
+      "source": "https://cdn.tsetmc.com/api/Instrument/GetInstrumentInfo/35026822153186010",
+      "sha256": "fa7c66a24246d5076144fd3d1c75743b54b8f992cf675ac4ae2124ba4d03dae0",
+      "bytes": 970,
+      "retrieved_utc": "2026-12-15T08:05:36.869455+00:00"
+    },
+    "daily.json": {
+      "source": "https://cdn.tsetmc.com/api/ClosingPrice/GetClosingPriceDailyList/35026822153186010/0",
+      "sha256": "02567ad640d9a90a8eff9698e78ad231883cd64709a203d7e271a78ebcff29e1",
+      "bytes": 29827,
+      "retrieved_utc": "2026-12-15T08:05:36.932782+00:00"
+    },
+    "adjustments.json": {
+      "source": "https://cdn.tsetmc.com/api/ClosingPrice/GetPriceAdjustList/35026822153186010",
+      "sha256": "ffff6202aa2a41bce3579397b5aa8e25c92e092aaf0173f8e6930471b5b208f2",
+      "bytes": 18,
+      "retrieved_utc": "2026-12-15T08:05:37.014801+00:00"
+    }
+  },
+  "snapshot": "20261215T080536184081Z",
+  "cutoff_tehran": "2026-12-14",
+  "source_rows": 94,
+  "raw_rows": 94,
+  "start": "2026-08-02",
+  "end": "2026-12-14",
+  "missing_fields": [],
+  "adjustment": "none; raw pClosing in IRR; pDrCotVal is last trade",
+  "extract_sha256": "2d6157e790068194fd8274e485216e9e9520ff6e215234ce31757c66543e7621"
+}

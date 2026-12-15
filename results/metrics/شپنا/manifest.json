@@ -1,0 +1,50 @@
+{
+  "symbol": "شپنا",
+  "instrument_id": "7745894403636165",
+  "identity": {
+    "instrumentID": "IRO1PNES0001",
+    "cIsin": "IRO1PNES0000",
+    "lVal30": "پالايش نفت اصفهان",
+    "flow": 1,
+    "flowTitle": "بازار بورس",
+    "cgrValCotTitle": "بازار اول (تابلوی اصلی) بورس",
+    "yVal": "300",
+    "adjustment_records_all_dates": 20
+  },
+  "provider": "TSETMC",
+  "files": {
+    "search.json": {
+      "source": "https://cdn.tsetmc.com/api/Instrument/GetInstrumentSearch/شپنا",
+      "sha256": "ec4aa546cd5a1257fa81d2df8cd842e1141e2519cc664ced3fd3f37aba47c8f7",
+      "bytes": 15865,
+      "retrieved_utc": "2026-12-15T08:05:40.000426+00:00"
+    },
+    "identity.json": {
+      "source": "https://cdn.tsetmc.com/api/Instrument/GetInstrumentInfo/7745894403636165",
+      "sha256": "e440a2e973dab0649965e7e7ba41611496083ea278417ed61f671b58151d27e6",
+      "bytes": 1027,
+      "retrieved_utc": "2026-12-15T08:05:40.078836+00:00"
+    },
+    "daily.json": {
+      "source": "https://cdn.tsetmc.com/api/ClosingPrice/GetClosingPriceDailyList/7745894403636165/0",
+      "sha256": "41487aabb7d403ac11307b4921a2dc96c045293b68cdbba33b5efdfa8ac53bf7",
+      "bytes": 1400157,
+      "retrieved_utc": "2026-12-15T08:05:41.042460+00:00"
+    },
+    "adjustments.json": {
+      "source": "https://cdn.tsetmc.com/api/ClosingPrice/GetPriceAdjustList/7745894403636165",
+      "sha256": "3072a2cecc63d87cbb9899708c1e0cf856ddea3e8ab5f8bb5358a26ba9aab55a",
+      "bytes": 2748,
+      "retrieved_utc": "2026-12-15T08:05:41.137751+00:00"
+    }
+  },
+  "snapshot": "20261215T080539646224Z",
+  "cutoff_tehran": "2026-12-14",
+  "source_rows": 4410,
+  "raw_rows": 719,
+  "start": "2023-12-16",
+  "end": "2026-12-14",
+  "missing_fields": [],
+  "adjustment": "none; raw pClosing in IRR; pDrCotVal is last trade",
+  "extract_sha256": "4a5d40f9782c413daa7184976f0ec68095407659a613264b006a4e114f92652f"
+}
