@@ -1,0 +1,11 @@
+{
+  "model_version": "cp04.1-20261214",
+  "hashes": {
+    "شپنا/model_selection.json": "9bd5aacda2a37c74f4e63ee056b4b20a204a1bb95493675f7dc3a1e922ba39a4",
+    "شپنا/experiment_log.json": "14702cbdfb8007a687e0f001f3baccbf81c35e11d6d0d022c290b9f7ea9660b0",
+    "فملی/model_selection.json": "3be7fac9d458d0f8adfa0ef99bed080309d1c167386446a58c40115554e43277",
+    "فملی/experiment_log.json": "f6c6773e3be23b2fcbec675c6f054be44671bdcd895b9d833f936997e9fb5463",
+    "فولاد/model_selection.json": "88417007cc2756a68ee4037105fe99377540c6315e091344535940b5957f291d",
+    "فولاد/experiment_log.json": "c5c394d9b29b8fa792300e6bfc3904b2ab461d7cf9dd64ef7db560426cc20e19"
+  }
+}

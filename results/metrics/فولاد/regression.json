@@ -1,0 +1,324 @@
+{
+  "champion": "forest",
+  "diagnostic_model": "forest",
+  "validation": {
+    "zero": {
+      "n": 109,
+      "directional_accuracy": 0.42201834862385323,
+      "return_mae": 0.019546570978069038,
+      "return_rmse": 0.021535785633893734,
+      "return_r2": -0.06512759468850504,
+      "price_mae": 59.11009174311925,
+      "price_rmse": 66.54769966178567,
+      "price_r2": 0.9905828024652442,
+      "return_mae_pp": 1.9546570978069038,
+      "return_rmse_pp": 2.1535785633893734,
+      "price_mape_pct": 1.9400097921519581,
+      "relative_mae_improvement": 0.0
+    },
+    "mean": {
+      "n": 109,
+      "directional_accuracy": 0.42201834862385323,
+      "return_mae": 0.020018543522612026,
+      "return_rmse": 0.02232553670273161,
+      "return_r2": -0.14467978472476806,
+      "price_mae": 60.44543184835216,
+      "price_rmse": 68.66082800623644,
+      "price_r2": 0.9899752475433138,
+      "return_mae_pp": 2.0018543522612027,
+      "return_rmse_pp": 2.2325536702731608,
+      "price_mape_pct": 1.9821462935965029,
+      "relative_mae_improvement": -0.024146053293569114
+    },
+    "previous": {
+      "n": 109,
+      "directional_accuracy": 0.5963302752293578,
+      "return_mae": 0.019001176872294478,
+      "return_rmse": 0.024640998939127298,
+      "return_r2": -0.39443031913536686,
+      "price_mae": 58.20865155745913,
+      "price_rmse": 77.24609322676214,
+      "price_r2": 0.9873115482583174,
+      "return_mae_pp": 1.9001176872294478,
+      "return_rmse_pp": 2.4640998939127297,
+      "price_mape_pct": 1.8962862164563148,
+      "relative_mae_improvement": 0.02790229070799599
+    },
+    "ridge": {
+      "n": 109,
+      "directional_accuracy": 0.7247706422018348,
+      "return_mae": 0.016149235557546597,
+      "return_rmse": 0.01876003132676184,
+      "return_r2": 0.19174701807887629,
+      "price_mae": 49.12592709637632,
+      "price_rmse": 58.20344017041872,
+      "price_r2": 0.9927963451863158,
+      "return_mae_pp": 1.6149235557546597,
+      "return_rmse_pp": 1.876003132676184,
+      "price_mape_pct": 1.602763345350422,
+      "relative_mae_improvement": 0.17380723321416325
+    },
+    "forest": {
+      "n": 109,
+      "directional_accuracy": 0.6972477064220184,
+      "return_mae": 0.015915319060522536,
+      "return_rmse": 0.018889692768435516,
+      "return_r2": 0.18053579895169092,
+      "price_mae": 48.128599929443084,
+      "price_rmse": 58.63129553787209,
+      "price_r2": 0.9926900473194268,
+      "return_mae_pp": 1.5915319060522535,
+      "return_rmse_pp": 1.8889692768435515,
+      "price_mape_pct": 1.580346151641725,
+      "relative_mae_improvement": 0.1857743704315562
+    },
+    "xgb": {
+      "n": 109,
+      "directional_accuracy": 0.6513761467889908,
+      "return_mae": 0.01733857147116721,
+      "return_rmse": 0.02022927179208306,
+      "return_r2": 0.06018862780479284,
+      "price_mae": 52.94211651838396,
+      "price_rmse": 63.8977127828043,
+      "price_r2": 0.9913178714832076,
+      "return_mae_pp": 1.733857147116721,
+      "return_rmse_pp": 2.022927179208306,
+      "price_mape_pct": 1.7199336507486402,
+      "relative_mae_improvement": 0.11296096432357217
+    }
+  },
+  "test": {
+    "zero": {
+      "n": 110,
+      "directional_accuracy": 0.38181818181818183,
+      "return_mae": 0.025029792677161357,
+      "return_rmse": 0.03771251716569859,
+      "return_r2": -0.017869482371933865,
+      "price_mae": 96.80909090909091,
+      "price_rmse": 138.1118453217602,
+      "price_r2": 0.9837158572362611,
+      "return_mae_pp": 2.5029792677161358,
+      "return_rmse_pp": 3.771251716569859,
+      "price_mape_pct": 2.6055173614383147,
+      "relative_mae_improvement": 0.0
+    },
+    "mean": {
+      "n": 110,
+      "directional_accuracy": 0.38181818181818183,
+      "return_mae": 0.02517920123114008,
+      "return_rmse": 0.03780146365394204,
+      "return_r2": -0.022676516696803484,
+      "price_mae": 97.39081311400709,
+      "price_rmse": 138.51430832369502,
+      "price_r2": 0.9836208137746152,
+      "return_mae_pp": 2.517920123114008,
+      "return_rmse_pp": 3.780146365394204,
+      "price_mape_pct": 2.618811235145907,
+      "relative_mae_improvement": -0.005969228587141107
+    },
+    "previous": {
+      "n": 110,
+      "directional_accuracy": 0.6363636363636364,
+      "return_mae": 0.023880592266264346,
+      "return_rmse": 0.049586719374700994,
+      "return_r2": -0.7597533680032968,
+      "price_mae": 88.34579650358326,
+      "price_rmse": 164.7441719807375,
+      "price_r2": 0.976830153050309,
+      "return_mae_pp": 2.3880592266264347,
+      "return_rmse_pp": 4.9586719374701,
+      "price_mape_pct": 2.5192199561443887,
+      "relative_mae_improvement": 0.045913301229442816
+    },
+    "ridge": {
+      "n": 110,
+      "directional_accuracy": 0.6090909090909091,
+      "return_mae": 0.022057904667611664,
+      "return_rmse": 0.03717970643001348,
+      "return_r2": 0.010688711926723715,
+      "price_mae": 84.46749240459927,
+      "price_rmse": 134.45927365455438,
+      "price_r2": 0.9845657842411458,
+      "return_mae_pp": 2.2057904667611665,
+      "return_rmse_pp": 3.7179706430013484,
+      "price_mape_pct": 2.3199806478716942,
+      "relative_mae_improvement": 0.11873402420394064
+    },
+    "forest": {
+      "n": 110,
+      "directional_accuracy": 0.6363636363636364,
+      "return_mae": 0.02014484406962818,
+      "return_rmse": 0.03674959428073586,
+      "return_r2": 0.033445939908470446,
+      "price_mae": 77.27139613976883,
+      "price_rmse": 133.13432950290726,
+      "price_r2": 0.9848684590976591,
+      "return_mae_pp": 2.014484406962818,
+      "return_rmse_pp": 3.674959428073586,
+      "price_mape_pct": 2.13459567487052,
+      "relative_mae_improvement": 0.19516536435359644
+    },
+    "xgb": {
+      "n": 110,
+      "directional_accuracy": 0.6454545454545455,
+      "return_mae": 0.021325675467299292,
+      "return_rmse": 0.03675428599675296,
+      "return_r2": 0.03319912974763983,
+      "price_mae": 82.42052069787962,
+      "price_rmse": 133.3829051220311,
+      "price_r2": 0.9848119020314084,
+      "return_mae_pp": 2.132567546729929,
+      "return_rmse_pp": 3.6754285996752962,
+      "price_mape_pct": 2.2495879404484675,
+      "relative_mae_improvement": 0.1479883296533222
+    }
+  },
+  "artifacts": {
+    "zero": {
+      "path": "models/فولاد/evaluation/regression_zero.joblib",
+      "bytes": 86,
+      "sha256": "5accabaaacb2689754aacb49e8ffb493da4a090b7d51ff697bdf9403160990c3",
+      "n_fit": 437,
+      "n_predictions": 110,
+      "training_seconds": 1.3999990187585354e-05,
+      "prediction_seconds": 1.3900003978051245e-05
+    },
+    "mean": {
+      "path": "models/فولاد/evaluation/regression_mean.joblib",
+      "bytes": 86,
+      "sha256": "b66b61d4587c0385ecd73ae4bb6cbec603b39929f11b71a845d99749bd46ff3d",
+      "n_fit": 437,
+      "n_predictions": 110,
+      "training_seconds": 2.4900000425986946e-05,
+      "prediction_seconds": 1.4499993994832039e-05
+    },
+    "previous": {
+      "path": "models/فولاد/evaluation/regression_previous.joblib",
+      "bytes": 89,
+      "sha256": "df4acb9da4af19391911a188ed01e1e1047dd74a3f0798e6a1fa5e588a931cc4",
+      "n_fit": 437,
+      "n_predictions": 110,
+      "training_seconds": 1.2100004823878407e-05,
+      "prediction_seconds": 4.910001007374376e-05
+    },
+    "ridge": {
+      "path": "models/فولاد/evaluation/regression_ridge.joblib",
+      "bytes": 1462,
+      "sha256": "0ad457b0ce0b3658e79ab3acbc12ff6171103eecb7b163360b0b27c2184962e6",
+      "n_fit": 437,
+      "n_predictions": 110,
+      "training_seconds": 0.0023013000027276576,
+      "prediction_seconds": 0.0007449999975506216
+    },
+    "forest": {
+      "path": "models/فولاد/evaluation/regression_forest.joblib",
+      "bytes": 109734,
+      "sha256": "e30ee344d611030a76303c357a61c9dfabcd1eae936f80af3d0d85f9942e5abb",
+      "n_fit": 437,
+      "n_predictions": 110,
+      "training_seconds": 0.1563758999982383,
+      "prediction_seconds": 0.006315599996014498
+    },
+    "xgb": {
+      "path": "models/فولاد/evaluation/regression_xgb.joblib",
+      "bytes": 19661,
+      "sha256": "c6d39866876b98e421ee4ffd5983a9a49fb478fb636526a718798714e33acd4d",
+      "n_fit": 437,
+      "n_predictions": 110,
+      "training_seconds": 0.031564900011289865,
+      "prediction_seconds": 0.001316699999733828
+    }
+  },
+  "importance": [
+    {
+      "feature": "ret_1",
+      "mean": 0.001824065424889576,
+      "std": 0.0006109270459273572
+    },
+    {
+      "feature": "last_gap",
+      "mean": 0.0015912347301405387,
+      "std": 0.00020928750562329516
+    },
+    {
+      "feature": "body",
+      "mean": 0.0007369517331143043,
+      "std": 0.00015680935491607447
+    },
+    {
+      "feature": "ret_3",
+      "mean": 0.0005629500867904639,
+      "std": 0.0003274726765252998
+    },
+    {
+      "feature": "sma_gap_5",
+      "mean": 0.0003574259429520485,
+      "std": 5.513547601333064e-05
+    },
+    {
+      "feature": "range",
+      "mean": 0.000323449634724168,
+      "std": 0.000105485386533851
+    },
+    {
+      "feature": "relative_volume",
+      "mean": 0.0001961734960580365,
+      "std": 0.00010812159069033791
+    },
+    {
+      "feature": "log_volume_change",
+      "mean": 0.00017945765911279895,
+      "std": 0.0001326311994184019
+    },
+    {
+      "feature": "open_gap",
+      "mean": 0.0001464451560859118,
+      "std": 8.490710132287821e-05
+    },
+    {
+      "feature": "ret_10",
+      "mean": 7.446886259097965e-05,
+      "std": 3.571923982031771e-05
+    },
+    {
+      "feature": "sma_gap_10",
+      "mean": 2.5234292688516845e-05,
+      "std": 3.271117603236483e-05
+    },
+    {
+      "feature": "vol_20",
+      "mean": 2.163591133011178e-05,
+      "std": 2.6088411122827474e-05
+    },
+    {
+      "feature": "rsi_14",
+      "mean": 1.823719496559413e-05,
+      "std": 2.3970352554149817e-05
+    },
+    {
+      "feature": "atr_14",
+      "mean": -9.495417249046067e-08,
+      "std": 4.0077224542227364e-05
+    },
+    {
+      "feature": "macd_signal",
+      "mean": -6.474529166532877e-07,
+      "std": 2.5642967157052585e-05
+    },
+    {
+      "feature": "macd",
+      "mean": -1.1602284802565005e-05,
+      "std": 1.4922892110869458e-05
+    },
+    {
+      "feature": "sma_gap_20",
+      "mean": -3.5651683118323106e-05,
+      "std": 2.6857353245996287e-05
+    },
+    {
+      "feature": "ret_5",
+      "mean": -0.00010748235211332606,
+      "std": 4.027916455216518e-05
+    }
+  ]
+}

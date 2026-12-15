@@ -2,6 +2,40 @@
 
 Salar Rahnama · 15 December 2026 · [فارسی](report_FA.md)
 
+## CP04 · Can models improve on persistence?
+
+**The answer depends on the stock and the measure.** The chosen classifiers exceeded last-direction persistence on two of three shares. The chosen return models beat the zero-return forecast on all three. On شپنا, repeating the previous return achieved the lowest test return MAE. These are measurements from a single chronological split.
+
+### Research design
+
+After independent review, we grouped unchanged and negative returns into the non-upward class because unchanged prices were too rare to estimate a third class reliably. We retained the original labels and every unchanged observation. The positive class requires a strictly positive next-session simple return. The decision threshold includes 0.50 in the up class. The regression estimates the same simple return, with the implied price equal to the current official close times one plus that estimate. These are separate predictions. The probability of an increase does not describe the probability of hitting a specific price.
+
+The December 14 snapshot was frozen. Earlier analysis had exposed descriptive test statistics and class counts. We froze the new rules before fitting and withheld test performance from selection. All 18 trailing features remained in place. Each stock required 250/50/50 observations and both binary classes in train, validation and test. فنقره had only 13/4/5. Its local output reports insufficient data.
+
+We compared fixed decisions and recent direction with fitted prevalence, and used zero, historical mean and previous return for regression. Logistic and ridge models apply a penalty to limit unstable coefficients. A random forest averages decision trees that learn combinations of predictors. XGBoost adds trees in sequence to reduce previous errors. Scaling for the linear models was learned from fitting rows only. A seeded CPU search tested eight logistic and five ridge configurations plus 12 draws per tree family and task. Baselines could win. Validation selected macro F1 for classification and minimum return MAE for regression, with Brier and RMSE as secondary measures. The [full report](checkpoints/CP04-report.md) links all 201 attempts, family settings, timings and test diagnostics.
+
+### Measured performance
+
+Return MAE is in percentage points. Values before and after the slash denote validation and test respectively. All selected return models were random forests.
+
+|Share|Classifier|Macro F1|Last direction test F1|Return MAE|Previous return test MAE|Zero test MAE|
+|---|---|---:|---:|---:|---:|---:|
+|شپنا|XGBoost|.7254 / .6860|.5730|1.8839 / 1.8260|1.7847|2.3903|
+|فملی|Logistic|.7330 / .6624|.6036|1.5176 / 1.9104|2.3930|2.4929|
+|فولاد|Logistic|.7459 / .6002|.6148|1.5915 / 2.0145|2.3881|2.5030|
+
+Test price MAEs were 211.56, 465.45 and 77.27 IRR respectively. The zero-return benchmark alone achieved price R² above .96 in all three cases. Return R² of the chosen models ranged from .0334 to .2363. The selected classifiers averaged .6495 test macro F1, down from .7348 on validation. The three stocks share market conditions. Their averages are descriptive.
+
+An example of imperfect reliability comes from فملی. Its highest probability bin averaged 86.9% while 77.1% of its 35 cases rose. Its test log loss exceeded historical prevalence. Raw probabilities are uncalibrated. Permutation tests identified last-trade divergence for شپنا, the five-session average gap for فملی and three-session momentum for فولاد as the largest classification dependencies. These diagnostics cannot establish cause.
+
+One reference break and one gap over seven days appeared per test set. Excluding reference breaks changed return MAE to 1.8275, 1.6730 and 1.7377 pp. Excluding long gaps separately gave 1.8016, 1.6730 and 1.7377 pp. Even a single event matters. The primary metrics include those dates. Flags depend on future information, stay out of the model and do not establish the specific cause. Price returns exclude cash payments.
+
+The pre-test refits joined training and validation with both purges preserved. A second set of models used all complete labels only after evaluation was frozen. Their next-session outputs stay local and have no observed outcome in this snapshot. No configuration failed. All 67 primary validation scores reproduced exactly. The [executed modeling notebook](../notebooks/02_model_training_evaluation.ipynb) and [instructions](../README.md) cover the workflow. Independent review precedes application work.
+
+---
+
+# CP01–CP03 · Original data preparation report
+
 ## What can be studied now?
 
 Four ordinary Iranian shares have reproducible next-session datasets. **شپنا is the strongest presentation example by sample size and class coverage**, with 585 usable cases and all three directions in each partition. Even here, only one validation and one test case have an unchanged close. A three-class demonstration must acknowledge that there is little evidence for evaluating the unchanged class. The originally requested فنقره has just 13 training cases. It is useful for showing how the pipeline handles a recent listing.

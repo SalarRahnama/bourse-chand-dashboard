@@ -1,0 +1,17 @@
+{
+  "model_version": "cp04.1-20261214",
+  "hashes": {
+    "شپنا/classification.json": "a0d002b7b25e82d6a7cda7db7a1b3ba25b9c14efc7a79edc4ca098b958bb618e",
+    "شپنا/regression.json": "6439bed9fb5c938f9e1eeed21cf37e8b91a031b2263dffe5c23ff94ab10d32b3",
+    "شپنا/sensitivity.json": "567f6e04a4ebfe7eeb5e24efd1cb6cbe47bc10f014d83ec656374a8e212e5eaf",
+    "شپنا/leaderboard.json": "0ec19671699483d5ea98f8ad50e4a3bfb6a48b35d4adf47042d955ae13a27de6",
+    "فملی/classification.json": "41f076c412ab4db1e364c6d0fea5d84a041f053fe0ec63aba07a43994352761c",
+    "فملی/regression.json": "fbb6f313878548f8d1bcd97f92efd5f7d13325bf14b7ad0344d1e0161765d209",
+    "فملی/sensitivity.json": "aa394baf0d7a6cc67538a67c56654f623237a7b0f2c18f544e22f55a94e3f1ac",
+    "فملی/leaderboard.json": "ea239f3cf9607a6bfa81a264f251be1df76ed96c9c44c2b8b5b5755852c8db54",
+    "فولاد/classification.json": "95ff478c63cd3dea803c30bdb23d7d47a717de2f6be8c16453a8f2c4c38a722c",
+    "فولاد/regression.json": "7bf7df58f05540e723dd3b2fba594682d3fa8ced5dd4c5493b92f82e06614502",
+    "فولاد/sensitivity.json": "1340f51afc360fb205623b14596b3da51e9818cfcabe9eac67c8cf25056a3ad0",
+    "فولاد/leaderboard.json": "87e47d16a1023cf50c0d7fa482cec69b7702e31c663889ccd61eef0a681d32d7"
+  }
+}

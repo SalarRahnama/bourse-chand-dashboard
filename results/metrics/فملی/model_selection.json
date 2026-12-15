@@ -1,0 +1,660 @@
+{
+  "model_version": "cp04.1-20261214",
+  "dataset_fingerprint": "7dfbd949f59635ec3adb70a28d455dcb849eac9e18bad28fc8623cc20eb43870",
+  "seed": 42,
+  "features": [
+    "ret_1",
+    "ret_3",
+    "ret_5",
+    "ret_10",
+    "sma_gap_5",
+    "sma_gap_10",
+    "sma_gap_20",
+    "rsi_14",
+    "macd",
+    "macd_signal",
+    "vol_20",
+    "atr_14",
+    "log_volume_change",
+    "relative_volume",
+    "range",
+    "body",
+    "open_gap",
+    "last_gap"
+  ],
+  "n_fit": 345,
+  "n_validation": 115,
+  "classification": {
+    "families": {
+      "majority": {
+        "draw": 0,
+        "params": {},
+        "validation": {
+          "n": 115,
+          "accuracy": 0.33043478260869563,
+          "balanced_accuracy": 0.5,
+          "macro_precision": 0.16521739130434782,
+          "macro_recall": 0.5,
+          "macro_f1": 0.24836601307189543,
+          "per_class": {
+            "non_up": {
+              "n": 38,
+              "precision": 0.33043478260869563,
+              "recall": 1.0,
+              "f1": 0.49673202614379086,
+              "precision_defined": true,
+              "recall_defined": true
+            },
+            "up": {
+              "n": 77,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "precision_defined": false,
+              "recall_defined": true
+            }
+          },
+          "confusion_matrix": [
+            [
+              38,
+              0
+            ],
+            [
+              77,
+              0
+            ]
+          ],
+          "mcc": null,
+          "roc_auc": 0.5,
+          "brier": 0.6695652173913044,
+          "log_loss": 24.133576617061046,
+          "reliability": [
+            {
+              "lower": 0.0,
+              "upper": 0.2,
+              "n": 115,
+              "mean_p": 0.0,
+              "frequency": 0.6695652173913044
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            },
+            {
+              "lower": 0.8,
+              "upper": 1.0,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            }
+          ]
+        }
+      },
+      "direction": {
+        "draw": 0,
+        "params": {},
+        "validation": {
+          "n": 115,
+          "accuracy": 0.6869565217391305,
+          "balanced_accuracy": 0.6462747778537252,
+          "macro_precision": 0.6462747778537252,
+          "macro_recall": 0.6462747778537252,
+          "macro_f1": 0.6462747778537252,
+          "per_class": {
+            "non_up": {
+              "n": 38,
+              "precision": 0.5263157894736842,
+              "recall": 0.5263157894736842,
+              "f1": 0.5263157894736842,
+              "precision_defined": true,
+              "recall_defined": true
+            },
+            "up": {
+              "n": 77,
+              "precision": 0.7662337662337663,
+              "recall": 0.7662337662337663,
+              "f1": 0.7662337662337663,
+              "precision_defined": true,
+              "recall_defined": true
+            }
+          },
+          "confusion_matrix": [
+            [
+              20,
+              18
+            ],
+            [
+              18,
+              59
+            ]
+          ],
+          "mcc": 0.29254955570745045,
+          "roc_auc": 0.6462747778537253,
+          "brier": 0.3130434782608696,
+          "log_loss": 11.283230626158414,
+          "reliability": [
+            {
+              "lower": 0.0,
+              "upper": 0.2,
+              "n": 38,
+              "mean_p": 0.0,
+              "frequency": 0.47368421052631576
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            },
+            {
+              "lower": 0.8,
+              "upper": 1.0,
+              "n": 77,
+              "mean_p": 1.0,
+              "frequency": 0.7662337662337663
+            }
+          ]
+        }
+      },
+      "frequency": {
+        "draw": 0,
+        "params": {},
+        "validation": {
+          "n": 115,
+          "accuracy": 0.33043478260869563,
+          "balanced_accuracy": 0.5,
+          "macro_precision": 0.16521739130434782,
+          "macro_recall": 0.5,
+          "macro_f1": 0.24836601307189543,
+          "per_class": {
+            "non_up": {
+              "n": 38,
+              "precision": 0.33043478260869563,
+              "recall": 1.0,
+              "f1": 0.49673202614379086,
+              "precision_defined": true,
+              "recall_defined": true
+            },
+            "up": {
+              "n": 77,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "precision_defined": false,
+              "recall_defined": true
+            }
+          },
+          "confusion_matrix": [
+            [
+              38,
+              0
+            ],
+            [
+              77,
+              0
+            ]
+          ],
+          "mcc": null,
+          "roc_auc": 0.5,
+          "brier": 0.2660197437513127,
+          "log_loss": 0.7252666345657011,
+          "reliability": [
+            {
+              "lower": 0.0,
+              "upper": 0.2,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 115,
+              "mean_p": 0.4579710144927536,
+              "frequency": 0.6695652173913044
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            },
+            {
+              "lower": 0.8,
+              "upper": 1.0,
+              "n": 0,
+              "mean_p": null,
+              "frequency": null
+            }
+          ]
+        }
+      },
+      "logistic": {
+        "draw": 3,
+        "params": {
+          "C": 0.1,
+          "class_weight": "balanced"
+        },
+        "validation": {
+          "n": 115,
+          "accuracy": 0.7739130434782608,
+          "balanced_accuracy": 0.7245386192754614,
+          "macro_precision": 0.7473644578313253,
+          "macro_recall": 0.7245386192754614,
+          "macro_f1": 0.7330357142857142,
+          "per_class": {
+            "non_up": {
+              "n": 38,
+              "precision": 0.6875,
+              "recall": 0.5789473684210527,
+              "f1": 0.6285714285714286,
+              "precision_defined": true,
+              "recall_defined": true
+            },
+            "up": {
+              "n": 77,
+              "precision": 0.8072289156626506,
+              "recall": 0.8701298701298701,
+              "f1": 0.8375,
+              "precision_defined": true,
+              "recall_defined": true
+            }
+          },
+          "confusion_matrix": [
+            [
+              22,
+              16
+            ],
+            [
+              10,
+              67
+            ]
+          ],
+          "mcc": 0.4713507136698485,
+          "roc_auc": 0.7846889952153111,
+          "brier": 0.16982237730040367,
+          "log_loss": 0.515263980853974,
+          "reliability": [
+            {
+              "lower": 0.0,
+              "upper": 0.2,
+              "n": 10,
+              "mean_p": 0.10256271588500054,
+              "frequency": 0.1
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 12,
+              "mean_p": 0.30266868034442823,
+              "frequency": 0.3333333333333333
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 21,
+              "mean_p": 0.5043160711553523,
+              "frequency": 0.6190476190476191
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 59,
+              "mean_p": 0.7119933523825724,
+              "frequency": 0.8135593220338984
+            },
+            {
+              "lower": 0.8,
+              "upper": 1.0,
+              "n": 13,
+              "mean_p": 0.8580302980238843,
+              "frequency": 0.8461538461538461
+            }
+          ]
+        }
+      },
+      "forest": {
+        "draw": 8,
+        "params": {
+          "n_estimators": 100,
+          "min_samples_leaf": 5,
+          "max_features": 1.0,
+          "max_depth": 3
+        },
+        "validation": {
+          "n": 115,
+          "accuracy": 0.7652173913043478,
+          "balanced_accuracy": 0.7247095010252904,
+          "macro_precision": 0.7348214285714285,
+          "macro_recall": 0.7247095010252904,
+          "macro_f1": 0.7290812320041882,
+          "per_class": {
+            "non_up": {
+              "n": 38,
+              "precision": 0.6571428571428571,
+              "recall": 0.6052631578947368,
+              "f1": 0.6301369863013698,
+              "precision_defined": true,
+              "recall_defined": true
+            },
+            "up": {
+              "n": 77,
+              "precision": 0.8125,
+              "recall": 0.8441558441558441,
+              "f1": 0.8280254777070064,
+              "precision_defined": true,
+              "recall_defined": true
+            }
+          },
+          "confusion_matrix": [
+            [
+              23,
+              15
+            ],
+            [
+              12,
+              65
+            ]
+          ],
+          "mcc": 0.4594196601989584,
+          "roc_auc": 0.7992139439507859,
+          "brier": 0.17548590068775607,
+          "log_loss": 0.5342176205992398,
+          "reliability": [
+            {
+              "lower": 0.0,
+              "upper": 0.2,
+              "n": 3,
+              "mean_p": 0.15812884959988557,
+              "frequency": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 27,
+              "mean_p": 0.2997002775574722,
+              "frequency": 0.3333333333333333
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 16,
+              "mean_p": 0.5211963212969982,
+              "frequency": 0.625
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 65,
+              "mean_p": 0.698910583639983,
+              "frequency": 0.8307692307692308
+            },
+            {
+              "lower": 0.8,
+              "upper": 1.0,
+              "n": 4,
+              "mean_p": 0.8238313356498601,
+              "frequency": 1.0
+            }
+          ]
+        }
+      },
+      "xgb": {
+        "draw": 7,
+        "params": {
+          "subsample": 1.0,
+          "n_estimators": 100,
+          "max_depth": 3,
+          "learning_rate": 0.1,
+          "colsample_bytree": 0.8
+        },
+        "validation": {
+          "n": 115,
+          "accuracy": 0.7217391304347827,
+          "balanced_accuracy": 0.7388926862611074,
+          "macro_precision": 0.7122040072859745,
+          "macro_recall": 0.7388926862611074,
+          "macro_f1": 0.7101449275362319,
+          "per_class": {
+            "non_up": {
+              "n": 38,
+              "precision": 0.5555555555555556,
+              "recall": 0.7894736842105263,
+              "f1": 0.6521739130434783,
+              "precision_defined": true,
+              "recall_defined": true
+            },
+            "up": {
+              "n": 77,
+              "precision": 0.8688524590163934,
+              "recall": 0.6883116883116883,
+              "f1": 0.7681159420289855,
+              "precision_defined": true,
+              "recall_defined": true
+            }
+          },
+          "confusion_matrix": [
+            [
+              30,
+              8
+            ],
+            [
+              24,
+              53
+            ]
+          ],
+          "mcc": 0.4503064971146565,
+          "roc_auc": 0.7901572112098427,
+          "brier": 0.19862028502439597,
+          "log_loss": 0.5755818163232186,
+          "reliability": [
+            {
+              "lower": 0.0,
+              "upper": 0.2,
+              "n": 20,
+              "mean_p": 0.13808545432984828,
+              "frequency": 0.3
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 27,
+              "mean_p": 0.2849419806842451,
+              "frequency": 0.5555555555555556
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 20,
+              "mean_p": 0.5197084650397301,
+              "frequency": 0.7
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 19,
+              "mean_p": 0.7294250412991172,
+              "frequency": 0.8421052631578947
+            },
+            {
+              "lower": 0.8,
+              "upper": 1.0,
+              "n": 29,
+              "mean_p": 0.8711951066707743,
+              "frequency": 0.896551724137931
+            }
+          ]
+        }
+      }
+    },
+    "champion": "logistic",
+    "diagnostic_model": "logistic"
+  },
+  "regression": {
+    "families": {
+      "zero": {
+        "draw": 0,
+        "params": {},
+        "validation": {
+          "n": 115,
+          "directional_accuracy": 0.33043478260869563,
+          "return_mae": 0.020637954416662444,
+          "return_rmse": 0.022925552091329064,
+          "return_r2": -0.2104552359605354,
+          "price_mae": 267.3913043478261,
+          "price_rmse": 315.71175626428345,
+          "price_r2": 0.9923040867637942,
+          "return_mae_pp": 2.0637954416662443,
+          "return_rmse_pp": 2.2925552091329062,
+          "price_mape_pct": 2.0379733868579524,
+          "relative_mae_improvement": 0.0
+        }
+      },
+      "mean": {
+        "draw": 0,
+        "params": {},
+        "validation": {
+          "n": 115,
+          "directional_accuracy": 0.6695652173913044,
+          "return_mae": 0.020556205246243346,
+          "return_rmse": 0.022826090682604057,
+          "return_r2": -0.19997501532335904,
+          "price_mae": 266.35845598289507,
+          "price_rmse": 314.4408548574754,
+          "price_r2": 0.992365922032888,
+          "return_mae_pp": 2.0556205246243344,
+          "return_rmse_pp": 2.2826090682604057,
+          "price_mape_pct": 2.030289733992371,
+          "relative_mae_improvement": 0.003961108197481855
+        }
+      },
+      "previous": {
+        "draw": 0,
+        "params": {},
+        "validation": {
+          "n": 115,
+          "directional_accuracy": 0.6869565217391305,
+          "return_mae": 0.01603684249455808,
+          "return_rmse": 0.022594149544001286,
+          "return_r2": -0.17571247116696287,
+          "price_mae": 191.6277414915025,
+          "price_rmse": 295.26425863835317,
+          "price_r2": 0.9932686772683433,
+          "return_mae_pp": 1.6036842494558081,
+          "return_rmse_pp": 2.2594149544001287,
+          "price_mape_pct": 1.5941752219935799,
+          "relative_mae_improvement": 0.2229441847390441
+        }
+      },
+      "ridge": {
+        "draw": 3,
+        "params": {
+          "alpha": 10
+        },
+        "validation": {
+          "n": 115,
+          "directional_accuracy": 0.7304347826086957,
+          "return_mae": 0.01641117857353408,
+          "return_rmse": 0.018683447213994953,
+          "return_r2": 0.19606091010447024,
+          "price_mae": 214.33681356303887,
+          "price_rmse": 263.7294538990454,
+          "price_r2": 0.9946297324201535,
+          "return_mae_pp": 1.641117857353408,
+          "return_rmse_pp": 1.8683447213994953,
+          "price_mape_pct": 1.6245803780130044,
+          "relative_mae_improvement": 0.20480594916499073
+        }
+      },
+      "forest": {
+        "draw": 11,
+        "params": {
+          "n_estimators": 100,
+          "min_samples_leaf": 10,
+          "max_features": 1.0,
+          "max_depth": 8
+        },
+        "validation": {
+          "n": 115,
+          "directional_accuracy": 0.7478260869565218,
+          "return_mae": 0.0151755862232889,
+          "return_rmse": 0.017902343506813485,
+          "return_r2": 0.2618767263733416,
+          "price_mae": 194.1527893425234,
+          "price_rmse": 247.85045304414558,
+          "price_r2": 0.9952569457869069,
+          "return_mae_pp": 1.5175586223288902,
+          "return_rmse_pp": 1.7902343506813485,
+          "price_mape_pct": 1.5032057251800872,
+          "relative_mae_improvement": 0.2646758531922814
+        }
+      },
+      "xgb": {
+        "draw": 10,
+        "params": {
+          "subsample": 1.0,
+          "n_estimators": 100,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "colsample_bytree": 1.0
+        },
+        "validation": {
+          "n": 115,
+          "directional_accuracy": 0.7478260869565218,
+          "return_mae": 0.01566077822207772,
+          "return_rmse": 0.01878340143111996,
+          "return_r2": 0.18743594364225613,
+          "price_mae": 201.78556158572306,
+          "price_rmse": 263.9026800765277,
+          "price_r2": 0.9946226753665902,
+          "return_mae_pp": 1.566077822207772,
+          "return_rmse_pp": 1.8783401431119962,
+          "price_mape_pct": 1.5486565795224434,
+          "relative_mae_improvement": 0.24116615891768345
+        }
+      }
+    },
+    "champion": "forest",
+    "diagnostic_model": "forest"
+  }
+}

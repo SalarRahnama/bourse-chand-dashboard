@@ -19,3 +19,9 @@ build/
 dist/
 *.egg-info/
 .ruff_cache/
+
+# CP04 local observations, forecast payloads and private charts
+results/predictions/
+results/metrics/*/forecast.json
+results/figures/*/cp04/
+*.joblib

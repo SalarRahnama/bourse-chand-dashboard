@@ -1,0 +1,80 @@
+{
+  "model_version": "cp04.1-20261214",
+  "symbols": {
+    "شپنا": {
+      "status": "ok",
+      "dataset_fingerprint": "563cfaaf8b197bbcefd79402a95fcd32ad895536c33dbf569b2f31d06bbad7a2",
+      "forecast": "results/metrics/شپنا/forecast.json",
+      "forecast_sha256": "1c95b00745267b99bc55d9426d3f7943d5d11b50516990c4c464003ac18c8934",
+      "metrics": "results/metrics/شپنا",
+      "models": "models/شپنا/{evaluation,inference}/",
+      "figures": "results/figures/شپنا/cp04/",
+      "predictions": "results/predictions/شپنا/"
+    },
+    "فملی": {
+      "status": "ok",
+      "dataset_fingerprint": "7dfbd949f59635ec3adb70a28d455dcb849eac9e18bad28fc8623cc20eb43870",
+      "forecast": "results/metrics/فملی/forecast.json",
+      "forecast_sha256": "cc18291e8a6045b75d9a19c5c89308e8b36617f39ac285520e5d22f36b1a1392",
+      "metrics": "results/metrics/فملی",
+      "models": "models/فملی/{evaluation,inference}/",
+      "figures": "results/figures/فملی/cp04/",
+      "predictions": "results/predictions/فملی/"
+    },
+    "فولاد": {
+      "status": "ok",
+      "dataset_fingerprint": "f5636fdd41513d8ae3c2e1adc2ce9d42398f303960f938657254354698dad514",
+      "forecast": "results/metrics/فولاد/forecast.json",
+      "forecast_sha256": "4f2f0e57e2ef0a36977709b2a8283adf780e68cc13492eb62fc4ab12956f1ef9",
+      "metrics": "results/metrics/فولاد",
+      "models": "models/فولاد/{evaluation,inference}/",
+      "figures": "results/figures/فولاد/cp04/",
+      "predictions": "results/predictions/فولاد/"
+    },
+    "فنقره": {
+      "status": "insufficient_data",
+      "dataset_fingerprint": "24712ade6ac775bf4c7e9321a9507a8a3ab63c322fb068e9b398db5bd536fa5c",
+      "forecast": "results/metrics/فنقره/forecast.json",
+      "forecast_sha256": "b70e95f0634d5eec99b206af2b5890faba5c1b614bc367c3a3a58fc4a0afdd8d"
+    }
+  },
+  "macro_selected": {
+    "classification": {
+      "validation": {
+        "macro_f1": 0.7347674214593128,
+        "accuracy": 0.756046518025391,
+        "roc_auc": 0.7531088921249104,
+        "brier": 0.19198331886400374,
+        "log_loss": 0.5722319001780194
+      },
+      "test": {
+        "macro_f1": 0.6495482670632415,
+        "accuracy": 0.6794024405362804,
+        "roc_auc": 0.7055031713642395,
+        "brier": 0.21636690676654716,
+        "log_loss": 0.6435661247066559
+      }
+    },
+    "regression": {
+      "validation": {
+        "return_mae_pp": 1.6643354543090219,
+        "return_rmse_pp": 2.105230203534552,
+        "relative_mae_improvement": 0.19356145360156815
+      },
+      "test": {
+        "return_mae_pp": 1.9169605371109872,
+        "return_rmse_pp": 3.0448051825485947,
+        "relative_mae_improvement": 0.2216360965590641
+      }
+    }
+  },
+  "fingerprint": "SHA-256 of concatenated LF-normalized manifest.json, eda.json, features.json",
+  "schema": {
+    "forecast": "Local UTF-8 JSON. Branch on status before reading fields.",
+    "ok": "probability_up + probability_non_up = 1, expected_return fractional, prices in IRR. historical[task][validation|test] refers to earlier fits. instrument_id is a string.",
+    "insufficient_data": "counts, message and message_fa only beyond provenance",
+    "metrics": "classification/regression.json by split and family, leaderboard.json by task, sensitivity.json by subset, model_selection.json by task, experiment_log.json by draw",
+    "predictions": "Local {classification,regression}_test.csv, one row per sample",
+    "models": "Local {task}_{family}.joblib, evaluation or inference directory"
+  }
+}
