@@ -1,0 +1,150 @@
+{
+  "dimensions": [
+    94,
+    12
+  ],
+  "dtypes": {
+    "symbol": "str",
+    "date": "datetime64[us]",
+    "instrument_id": "str",
+    "open": "float64",
+    "high": "float64",
+    "low": "float64",
+    "last": "float64",
+    "close": "float64",
+    "volume": "float64",
+    "value": "float64",
+    "transactions": "float64",
+    "reference": "float64"
+  },
+  "missing": {
+    "symbol": 0,
+    "date": 0,
+    "instrument_id": 0,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "last": 0,
+    "close": 0,
+    "volume": 0,
+    "value": 0,
+    "transactions": 0,
+    "reference": 0
+  },
+  "operations": [
+    {
+      "step": "normalize Gregorian dates and numbers",
+      "before": 94,
+      "after": 94,
+      "removed": 0
+    },
+    {
+      "step": "chronological sort",
+      "before": 94,
+      "after": 94,
+      "removed": 0
+    },
+    {
+      "step": "remove exact duplicates",
+      "before": 94,
+      "after": 94,
+      "removed": 0
+    },
+    {
+      "step": "exclude sessions without trades",
+      "before": 94,
+      "after": 58,
+      "removed": 36
+    },
+    {
+      "step": "validate traded OHLC and official price",
+      "before": 58,
+      "after": 58,
+      "removed": 0
+    }
+  ],
+  "duplicate_dates": [],
+  "nonpositive_price_rows_before_filter": 36,
+  "outside_range": [],
+  "start": "2026-09-22",
+  "end": "2026-12-14",
+  "clean_rows": 58,
+  "clean_dtypes": {
+    "symbol": "str",
+    "date": "datetime64[us]",
+    "instrument_id": "str",
+    "open": "float64",
+    "high": "float64",
+    "low": "float64",
+    "last": "float64",
+    "close": "float64",
+    "volume": "float64",
+    "value": "float64",
+    "transactions": "float64",
+    "reference": "float64"
+  },
+  "clean_missing": {
+    "symbol": 0,
+    "date": 0,
+    "instrument_id": 0,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "last": 0,
+    "close": 0,
+    "volume": 0,
+    "value": 0,
+    "transactions": 0,
+    "reference": 0
+  },
+  "reference_breaks": [],
+  "large_moves": [],
+  "max_gap_days": 5,
+  "gaps_over_week": {},
+  "gap_counts": {
+    "1": 45,
+    "3": 11,
+    "5": 1
+  },
+  "statistics": {
+    "close": {
+      "count": 58.0,
+      "mean": 27078.7586206897,
+      "std": 4987.6064903035,
+      "min": 15818.0,
+      "1%": 16087.04,
+      "25%": 24007.5,
+      "50%": 29045.0,
+      "75%": 30347.5,
+      "99%": 33562.9,
+      "max": 33580.0
+    },
+    "volume": {
+      "count": 58.0,
+      "mean": 79227336.18965517,
+      "std": 125154066.08007856,
+      "min": 4347077.0,
+      "1%": 10943834.06,
+      "25%": 39682543.75,
+      "50%": 48559761.5,
+      "75%": 72017629.5,
+      "99%": 628441332.5399998,
+      "max": 864981459.0
+    },
+    "simple_return": {
+      "count": 57.0,
+      "mean": 0.0125800542,
+      "std": 0.0229470891,
+      "min": -0.0299227799,
+      "1%": -0.0298824411,
+      "25%": -0.0057393653,
+      "50%": 0.0274380165,
+      "75%": 0.0297473513,
+      "99%": 0.0299386224,
+      "max": 0.0299769408
+    }
+  },
+  "adjustment_dates": [],
+  "extract_sha256": "2d6157e790068194fd8274e485216e9e9520ff6e215234ce31757c66543e7621",
+  "clean_sha256": "91516acc823fb480144d1959b2ee3580f1b60996104d2095601fc595ff4d3099"
+}

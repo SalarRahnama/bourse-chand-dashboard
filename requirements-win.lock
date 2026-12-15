@@ -1,5 +1,4 @@
 anyio==4.16.0
-arabic-reshaper==3.1.0
 argon2-cffi==25.1.0
 argon2-cffi-bindings==26.2.0
 arrow==1.4.0
@@ -82,7 +81,6 @@ pycparser==3.12
 Pygments==2.21.0
 pyparsing==3.3.3
 pytest==9.2.0
-python-bidi==0.6.12
 python-dateutil==4.0.0
 python-json-logger==4.2.0
 pywinpty==3.1.2

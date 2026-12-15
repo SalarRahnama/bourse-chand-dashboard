@@ -1,0 +1,199 @@
+{
+  "dimensions": [
+    719,
+    12
+  ],
+  "dtypes": {
+    "symbol": "str",
+    "date": "datetime64[us]",
+    "instrument_id": "str",
+    "open": "float64",
+    "high": "float64",
+    "low": "float64",
+    "last": "float64",
+    "close": "float64",
+    "volume": "float64",
+    "value": "float64",
+    "transactions": "float64",
+    "reference": "float64"
+  },
+  "missing": {
+    "symbol": 0,
+    "date": 0,
+    "instrument_id": 0,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "last": 0,
+    "close": 0,
+    "volume": 0,
+    "value": 0,
+    "transactions": 0,
+    "reference": 0
+  },
+  "operations": [
+    {
+      "step": "normalize Gregorian dates and numbers",
+      "before": 719,
+      "after": 719,
+      "removed": 0
+    },
+    {
+      "step": "chronological sort",
+      "before": 719,
+      "after": 719,
+      "removed": 0
+    },
+    {
+      "step": "remove exact duplicates",
+      "before": 719,
+      "after": 719,
+      "removed": 0
+    },
+    {
+      "step": "exclude sessions without trades",
+      "before": 719,
+      "after": 621,
+      "removed": 98
+    },
+    {
+      "step": "validate traded OHLC and official price",
+      "before": 621,
+      "after": 621,
+      "removed": 0
+    }
+  ],
+  "duplicate_dates": [],
+  "nonpositive_price_rows_before_filter": 98,
+  "outside_range": [
+    "2024-04-14",
+    "2024-06-24",
+    "2024-08-17",
+    "2024-09-28",
+    "2024-10-02",
+    "2024-10-05",
+    "2024-10-06",
+    "2024-10-07",
+    "2024-10-20",
+    "2024-10-23",
+    "2024-10-27",
+    "2024-11-03",
+    "2024-11-09",
+    "2024-11-10",
+    "2024-11-16",
+    "2025-06-28",
+    "2025-07-29"
+  ],
+  "start": "2023-12-16",
+  "end": "2026-12-14",
+  "clean_rows": 621,
+  "clean_dtypes": {
+    "symbol": "str",
+    "date": "datetime64[us]",
+    "instrument_id": "str",
+    "open": "float64",
+    "high": "float64",
+    "low": "float64",
+    "last": "float64",
+    "close": "float64",
+    "volume": "float64",
+    "value": "float64",
+    "transactions": "float64",
+    "reference": "float64"
+  },
+  "clean_missing": {
+    "symbol": 0,
+    "date": 0,
+    "instrument_id": 0,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "last": 0,
+    "close": 0,
+    "volume": 0,
+    "value": 0,
+    "transactions": 0,
+    "reference": 0
+  },
+  "reference_breaks": [
+    "2024-02-27",
+    "2024-07-21",
+    "2025-03-25",
+    "2025-07-23",
+    "2026-05-19",
+    "2026-07-25"
+  ],
+  "large_moves": [
+    "2024-02-27",
+    "2024-07-21",
+    "2025-03-25",
+    "2026-05-19"
+  ],
+  "max_gap_days": 83,
+  "gaps_over_week": {
+    "2024-02-27": 9,
+    "2025-03-25": 13,
+    "2025-06-28": 17,
+    "2026-05-19": 83,
+    "2026-10-25": 25
+  },
+  "gap_counts": {
+    "1": 463,
+    "2": 15,
+    "3": 112,
+    "4": 17,
+    "5": 1,
+    "6": 4,
+    "7": 3,
+    "9": 1,
+    "13": 1,
+    "17": 1,
+    "25": 1,
+    "83": 1
+  },
+  "statistics": {
+    "close": {
+      "count": 621.0,
+      "mean": 6258.5040257649,
+      "std": 3038.4458865061,
+      "min": 2945.0,
+      "1%": 3037.4,
+      "25%": 4039.0,
+      "50%": 5210.0,
+      "75%": 7640.0,
+      "99%": 14486.0,
+      "max": 15630.0
+    },
+    "volume": {
+      "count": 621.0,
+      "mean": 335307919.12077296,
+      "std": 432004602.8423941,
+      "min": 3533393.0,
+      "1%": 13628821.2,
+      "25%": 76731427.0,
+      "50%": 190951238.0,
+      "75%": 440484601.0,
+      "99%": 2047860867.3999946,
+      "max": 4040364199.0
+    },
+    "simple_return": {
+      "count": 620.0,
+      "mean": 0.0014837503,
+      "std": 0.0305833265,
+      "min": -0.3920779221,
+      "1%": -0.0492823364,
+      "25%": -0.014849276,
+      "50%": 0.0030653519,
+      "75%": 0.0240359423,
+      "99%": 0.0338348848,
+      "max": 0.0692048012
+    }
+  },
+  "adjustment_dates": [
+    "2024-07-20",
+    "2025-07-21",
+    "2026-07-21"
+  ],
+  "extract_sha256": "4a5d40f9782c413daa7184976f0ec68095407659a613264b006a4e114f92652f",
+  "clean_sha256": "e844799c12fb068f7523b07e14d1895e3939672cc62cc9b601c5779f4ccbe1fc"
+}
