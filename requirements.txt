@@ -14,3 +14,7 @@ nbconvert==7.18.0
 nbformat==5.11.1
 ipykernel==7.4.0
 urllib3==2.8.1
+fastapi==0.168.1
+uvicorn==0.57.0
+pydantic==2.14.4
+httpx==0.29.0

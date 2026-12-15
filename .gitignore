@@ -25,3 +25,11 @@ results/predictions/
 results/metrics/*/forecast.json
 results/figures/*/cp04/
 *.joblib
+
+# Local dashboard and presentation
+node_modules/
+.vite/
+playwright-report/
+test-results/
+screenshots/
+*.tsbuildinfo
