@@ -1,0 +1,16 @@
+{
+  "symbol": "فنقره",
+  "instrument_id": "35026822153186010",
+  "model_version": "cp04.1-20261214",
+  "source_timestamp_utc": "2026-12-15T08:05:36.932782+00:00",
+  "last_completed_session": "2026-12-14",
+  "dataset_fingerprint": "24712ade6ac775bf4c7e9321a9507a8a3ab63c322fb068e9b398db5bd536fa5c",
+  "status": "insufficient_data",
+  "counts": [
+    13,
+    4,
+    5
+  ],
+  "message": "13/4/5 observations fall below the required 250/50/50. No forecast.",
+  "message_fa": "سابقهٔ معاملاتی برای آموزش و ارزیابی کافی نیست. پیش‌بینی ارائه نمی‌شود."
+}

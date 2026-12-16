@@ -1,6 +1,39 @@
 # Bourse Chand (بورس چند؟)
 
-**Salar Rahnama** · Iranian equities research · v0.1.0 · CP00–CP07 complete
+**Private dashboard copy • Salar Rahnama • December 14, 2026 snapshot**
+
+This copy includes the compiled React dashboard and the verified data for شپنا, فملی, فولاد and فنقره. Keep this repository private. Do not push this branch to the public project or share its files.
+
+## Run on a second Windows computer
+
+Install Git and 64-bit Python 3.11 with the Windows Python launcher. Sign in to GitHub as SalarRahnama when Git prompts you. In PowerShell, run
+
+```powershell
+git clone https://github.com/SalarRahnama/bourse-chand-dashboard.git
+Set-Location bourse-chand-dashboard
+.\dashboard.cmd
+```
+
+Open [the dashboard](http://127.0.0.1:8000) once the server starts. Leave the window open. The first run downloads Python dependencies and verifies the snapshot. Later you can double-click **dashboard.cmd** offline. No Node.js installation or market connection is needed. Stop with Ctrl+C. If the port is busy, run `.\dashboard.cmd -Port 8001` and open [port 8001](http://127.0.0.1:8001).
+
+The [health check](http://127.0.0.1:8000/api/health) should report `ok` and `verified`. If installation is interrupted, reconnect and run the launcher again. If a snapshot check fails, clone this private repository into a fresh directory. Do not refresh market data or retrain models to fix a missing file.
+
+### Other operating systems
+
+On Linux or macOS with Python 3.11, use the commands below from the clone. This path has not been tested on another operating system. XGBoost may require the platform's OpenMP runtime.
+
+```sh
+python3.11 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements-dashboard.txt
+python -m backend.services && python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+```
+
+## Contents and scope
+
+The private snapshot adds 24 processed CSVs, four forecast or eligibility responses, six test prediction CSVs and 36 diagnostic figures to the [public v0.1.0 release](https://github.com/SalarRahnama/bourse-chand/releases/tag/v0.1.0). All 76 figures are available. The API reads frozen results. Replaying the original acquisition and model training requires additional raw exchange archives and model files kept on the research computer. The presentation materials and recovery archive also stay there.
+
+## Research overview
 
 [Release notes](docs/RELEASE_NOTES.md) · [Qualification](docs/checkpoints/CP07-report.md) · [راهنمای نمایش](docs/DEMO_GUIDE.md) · [Changelog](CHANGELOG.md)
 
@@ -15,19 +48,6 @@ The three selected classifiers averaged **67.94% test accuracy** and **0.6495 ma
 The offline research pipeline produced versioned CSV and JSON files, checksums and figures. The FastAPI service validates these against the frozen snapshot and serves the production React application on loopback. ECharts displays time in trading order. The last trade closes each candle. A separate series shows the official close, and a single marker represents its next-session estimate. The dashboard neither contacts the exchange nor loads model weights.
 
 The release includes source code and public research documentation. On the prepared computer, the private `deliverables/` directory holds both 16-page reports, two 15-slide presentations, Persian speaking notes, 40 technical questions, a demonstration kit and the recovery archive. See the [API contract](docs/checkpoints/CP05-report.md) and [dashboard walkthrough](docs/checkpoints/CP06-report.md).
-
-## Open the offline dashboard
-
-On the prepared Windows machine, run the following from the project root.
-
-```powershell
-Set-Location E:\Bourse_Chand
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\start.ps1
-```
-
-Open [Bourse Chand](http://127.0.0.1:8000). Stop the foreground server with Ctrl+C. Use `-Port 8001` for another local port or `-Build` to rebuild after source changes. The script checks Python dependencies and the December 14 snapshot before serving the app. It builds the frontend if needed. No internet connection is required after installation.
-
-**The public clone alone cannot serve the dashboard.** The qualified machine also holds private processed CSVs, forecast JSON, prediction CSVs and CP04 PNGs. Keep these with their original manifests. Restore missing inputs from the approved snapshot. Running the pipeline again would change the evidence.
 
 Start with شپنا in Stock Overview. Use the symbol menu to explore فملی، فولاد or فنقره. AI Forecast separates the next-session estimate from historical observations. Model Laboratory compares validation selections with test leaders and simple benchmarks. Research explains ten stages and provides the original figures. The short history of فنقره supports exploration only.
 
@@ -56,13 +76,11 @@ The December 15, 2026 run obtained four real histories through December 14. It p
 |فملی|TSE|612|576|No unchanged validation or test targets|
 |شپنا|TSE|621|585|Only one unchanged label in each held-out period|
 
-## Install
+## Optional development setup
 
-Tested on Windows with Python 3.11.9, Git and PowerShell. Use a project-local environment. No GPU is required.
+The launcher is sufficient for dashboard use. For the original research environment, run these additional commands in the private project directory after setup.
 
 ```powershell
-git clone https://github.com/SalarRahnama/bourse-chand.git
-Set-Location bourse-chand
 $env:PYTHONUTF8 = "1"
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1

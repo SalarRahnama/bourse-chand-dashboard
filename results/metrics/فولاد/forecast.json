@@ -1,0 +1,225 @@
+{
+  "symbol": "فولاد",
+  "instrument_id": "46348559193224090",
+  "model_version": "cp04.1-20261214",
+  "source_timestamp_utc": "2026-12-15T08:05:38.535087+00:00",
+  "last_completed_session": "2026-12-14",
+  "dataset_fingerprint": "f5636fdd41513d8ae3c2e1adc2ce9d42398f303960f938657254354698dad514",
+  "status": "ok",
+  "current_close_irr": 5820.0,
+  "historical": {
+    "classification": {
+      "validation": {
+        "n": 109,
+        "accuracy": 0.7614678899082569,
+        "balanced_accuracy": 0.740855762594893,
+        "macro_precision": 0.7656012176560122,
+        "macro_recall": 0.740855762594893,
+        "macro_f1": 0.7458751793400287,
+        "per_class": {
+          "non_up": {
+            "n": 46,
+            "precision": 0.7777777777777778,
+            "recall": 0.6086956521739131,
+            "f1": 0.6829268292682927,
+            "precision_defined": true,
+            "recall_defined": true
+          },
+          "up": {
+            "n": 63,
+            "precision": 0.7534246575342466,
+            "recall": 0.873015873015873,
+            "f1": 0.8088235294117647,
+            "precision_defined": true,
+            "recall_defined": true
+          }
+        },
+        "confusion_matrix": [
+          [
+            28,
+            18
+          ],
+          [
+            8,
+            55
+          ]
+        ],
+        "mcc": 0.5058520883605048,
+        "roc_auc": 0.7774327122153208,
+        "brier": 0.1880326723463532,
+        "log_loss": 0.5634897826008196,
+        "reliability": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 6,
+            "mean_p": 0.13591487935828586,
+            "frequency": 0.16666666666666666
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 15,
+            "mean_p": 0.29766427872253953,
+            "frequency": 0.13333333333333333
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 30,
+            "mean_p": 0.4994528706155606,
+            "frequency": 0.5
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 46,
+            "mean_p": 0.68691451323813,
+            "frequency": 0.7608695652173914
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 12,
+            "mean_p": 0.8601791343751105,
+            "frequency": 0.8333333333333334
+          }
+        ]
+      },
+      "test": {
+        "n": 110,
+        "accuracy": 0.6454545454545455,
+        "balanced_accuracy": 0.5994397759103641,
+        "macro_precision": 0.615965700285831,
+        "macro_recall": 0.5994397759103641,
+        "macro_f1": 0.6002236511042773,
+        "per_class": {
+          "non_up": {
+            "n": 42,
+            "precision": 0.5483870967741935,
+            "recall": 0.40476190476190477,
+            "f1": 0.4657534246575342,
+            "precision_defined": true,
+            "recall_defined": true
+          },
+          "up": {
+            "n": 68,
+            "precision": 0.6835443037974683,
+            "recall": 0.7941176470588235,
+            "f1": 0.7346938775510204,
+            "precision_defined": true,
+            "recall_defined": true
+          }
+        },
+        "confusion_matrix": [
+          [
+            17,
+            25
+          ],
+          [
+            14,
+            54
+          ]
+        ],
+        "mcc": 0.21477060552795843,
+        "roc_auc": 0.6698179271708684,
+        "brier": 0.2318444966570842,
+        "log_loss": 0.6760389863241072,
+        "reliability": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 7,
+            "mean_p": 0.10103030060143751,
+            "frequency": 0.42857142857142855
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 19,
+            "mean_p": 0.29138532861578803,
+            "frequency": 0.5263157894736842
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 15,
+            "mean_p": 0.5223377058948662,
+            "frequency": 0.4666666666666667
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 54,
+            "mean_p": 0.7130269435821572,
+            "frequency": 0.6296296296296297
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 15,
+            "mean_p": 0.8757291233440018,
+            "frequency": 0.9333333333333333
+          }
+        ]
+      }
+    },
+    "regression": {
+      "validation": {
+        "n": 109,
+        "directional_accuracy": 0.6972477064220184,
+        "return_mae": 0.015915319060522536,
+        "return_rmse": 0.018889692768435516,
+        "return_r2": 0.18053579895169092,
+        "price_mae": 48.128599929443084,
+        "price_rmse": 58.63129553787209,
+        "price_r2": 0.9926900473194268,
+        "return_mae_pp": 1.5915319060522535,
+        "return_rmse_pp": 1.8889692768435515,
+        "price_mape_pct": 1.580346151641725,
+        "relative_mae_improvement": 0.1857743704315562
+      },
+      "test": {
+        "n": 110,
+        "directional_accuracy": 0.6363636363636364,
+        "return_mae": 0.02014484406962818,
+        "return_rmse": 0.03674959428073586,
+        "return_r2": 0.033445939908470446,
+        "price_mae": 77.27139613976883,
+        "price_rmse": 133.13432950290726,
+        "price_r2": 0.9848684590976591,
+        "return_mae_pp": 2.014484406962818,
+        "return_rmse_pp": 3.674959428073586,
+        "price_mape_pct": 2.13459567487052,
+        "relative_mae_improvement": 0.19516536435359644
+      }
+    }
+  },
+  "inference_artifacts": {
+    "classification": {
+      "path": "models/فولاد/inference/classification_logistic.joblib",
+      "bytes": 1598,
+      "sha256": "40f97fa05e5c3fe9c6e71549923c88256e0ca47ab7ff27f76dd81c378cfeca39",
+      "n_fit": 549,
+      "n_predictions": 1,
+      "training_seconds": 0.006895999991684221,
+      "prediction_seconds": 0.0007978000066941604
+    },
+    "regression": {
+      "path": "models/فولاد/inference/regression_forest.joblib",
+      "bytes": 126329,
+      "sha256": "519436ac3ef980a725c4f8e5def01f796dc75b59906252d7788a54282a10d741",
+      "n_fit": 549,
+      "n_predictions": 1,
+      "training_seconds": 0.19869829999515787,
+      "prediction_seconds": 0.0063812000007601455
+    }
+  },
+  "classification_model": "logistic",
+  "regression_model": "forest",
+  "probability_up": 0.37241714547136834,
+  "probability_non_up": 0.6275828545286317,
+  "expected_return": -0.011749935065319978,
+  "expected_price_irr": 5751.615377919838,
+  "direction_disagreement": false
+}

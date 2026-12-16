@@ -1,0 +1,225 @@
+{
+  "symbol": "فملی",
+  "instrument_id": "35425587644337450",
+  "model_version": "cp04.1-20261214",
+  "source_timestamp_utc": "2026-12-15T08:05:39.512578+00:00",
+  "last_completed_session": "2026-12-14",
+  "dataset_fingerprint": "7dfbd949f59635ec3adb70a28d455dcb849eac9e18bad28fc8623cc20eb43870",
+  "status": "ok",
+  "current_close_irr": 28420.0,
+  "historical": {
+    "classification": {
+      "validation": {
+        "n": 115,
+        "accuracy": 0.7739130434782608,
+        "balanced_accuracy": 0.7245386192754614,
+        "macro_precision": 0.7473644578313253,
+        "macro_recall": 0.7245386192754614,
+        "macro_f1": 0.7330357142857142,
+        "per_class": {
+          "non_up": {
+            "n": 38,
+            "precision": 0.6875,
+            "recall": 0.5789473684210527,
+            "f1": 0.6285714285714286,
+            "precision_defined": true,
+            "recall_defined": true
+          },
+          "up": {
+            "n": 77,
+            "precision": 0.8072289156626506,
+            "recall": 0.8701298701298701,
+            "f1": 0.8375,
+            "precision_defined": true,
+            "recall_defined": true
+          }
+        },
+        "confusion_matrix": [
+          [
+            22,
+            16
+          ],
+          [
+            10,
+            67
+          ]
+        ],
+        "mcc": 0.4713507136698485,
+        "roc_auc": 0.7846889952153111,
+        "brier": 0.16982237730040367,
+        "log_loss": 0.515263980853974,
+        "reliability": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 10,
+            "mean_p": 0.10256271588500054,
+            "frequency": 0.1
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 12,
+            "mean_p": 0.30266868034442823,
+            "frequency": 0.3333333333333333
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 21,
+            "mean_p": 0.5043160711553523,
+            "frequency": 0.6190476190476191
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 59,
+            "mean_p": 0.7119933523825724,
+            "frequency": 0.8135593220338984
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 13,
+            "mean_p": 0.8580302980238843,
+            "frequency": 0.8461538461538461
+          }
+        ]
+      },
+      "test": {
+        "n": 116,
+        "accuracy": 0.6724137931034483,
+        "balanced_accuracy": 0.6612121212121211,
+        "macro_precision": 0.6652173913043478,
+        "macro_recall": 0.6612121212121211,
+        "macro_f1": 0.6623774509803921,
+        "per_class": {
+          "non_up": {
+            "n": 50,
+            "precision": 0.6304347826086957,
+            "recall": 0.58,
+            "f1": 0.6041666666666666,
+            "precision_defined": true,
+            "recall_defined": true
+          },
+          "up": {
+            "n": 66,
+            "precision": 0.7,
+            "recall": 0.7424242424242424,
+            "f1": 0.7205882352941176,
+            "precision_defined": true,
+            "recall_defined": true
+          }
+        },
+        "confusion_matrix": [
+          [
+            29,
+            21
+          ],
+          [
+            17,
+            49
+          ]
+        ],
+        "mcc": 0.32640493938239956,
+        "roc_auc": 0.6906060606060606,
+        "brier": 0.23372286209749077,
+        "log_loss": 0.7051005754144392,
+        "reliability": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 16,
+            "mean_p": 0.0938631418316445,
+            "frequency": 0.3125
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 23,
+            "mean_p": 0.3012285400966997,
+            "frequency": 0.391304347826087
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 14,
+            "mean_p": 0.49146594964945317,
+            "frequency": 0.5
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 28,
+            "mean_p": 0.7273833232659548,
+            "frequency": 0.6428571428571429
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 35,
+            "mean_p": 0.868844200641045,
+            "frequency": 0.7714285714285715
+          }
+        ]
+      }
+    },
+    "regression": {
+      "validation": {
+        "n": 115,
+        "directional_accuracy": 0.7478260869565218,
+        "return_mae": 0.0151755862232889,
+        "return_rmse": 0.017902343506813485,
+        "return_r2": 0.2618767263733416,
+        "price_mae": 194.1527893425234,
+        "price_rmse": 247.85045304414558,
+        "price_r2": 0.9952569457869069,
+        "return_mae_pp": 1.5175586223288902,
+        "return_rmse_pp": 1.7902343506813485,
+        "price_mape_pct": 1.5032057251800872,
+        "relative_mae_improvement": 0.2646758531922814
+      },
+      "test": {
+        "n": 116,
+        "directional_accuracy": 0.6982758620689655,
+        "return_mae": 0.019104125330248464,
+        "return_rmse": 0.03394201416999001,
+        "return_r2": 0.055088878270606934,
+        "price_mae": 465.4471805219596,
+        "price_rmse": 760.6164543704625,
+        "price_r2": 0.9707963981582053,
+        "return_mae_pp": 1.9104125330248463,
+        "return_rmse_pp": 3.394201416999001,
+        "price_mape_pct": 2.0031538467470944,
+        "relative_mae_improvement": 0.23364942244476428
+      }
+    }
+  },
+  "inference_artifacts": {
+    "classification": {
+      "path": "models/فملی/inference/classification_logistic.joblib",
+      "bytes": 1608,
+      "sha256": "8213a52153ff5f94556d4404c81a82e12098a66dfdfa2c556da1ec29a74c173e",
+      "n_fit": 578,
+      "n_predictions": 1,
+      "training_seconds": 0.00573600000643637,
+      "prediction_seconds": 0.0008299000037368387
+    },
+    "regression": {
+      "path": "models/فملی/inference/regression_forest.joblib",
+      "bytes": 141671,
+      "sha256": "aa10666fa3ae04d16fabf7820c9d23a6c7c2b7c968a9f9a36318cdff3a1de123",
+      "n_fit": 578,
+      "n_predictions": 1,
+      "training_seconds": 0.20665130000270437,
+      "prediction_seconds": 0.00644859999010805
+    }
+  },
+  "classification_model": "logistic",
+  "regression_model": "forest",
+  "probability_up": 0.15449483422964216,
+  "probability_non_up": 0.8455051657703578,
+  "expected_return": -0.009488943253140553,
+  "expected_price_irr": 28150.324232745745,
+  "direction_disagreement": false
+}

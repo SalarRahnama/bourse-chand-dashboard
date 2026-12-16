@@ -1,0 +1,225 @@
+{
+  "symbol": "شپنا",
+  "instrument_id": "7745894403636165",
+  "model_version": "cp04.1-20261214",
+  "source_timestamp_utc": "2026-12-15T08:05:41.042460+00:00",
+  "last_completed_session": "2026-12-14",
+  "dataset_fingerprint": "563cfaaf8b197bbcefd79402a95fcd32ad895536c33dbf569b2f31d06bbad7a2",
+  "status": "ok",
+  "current_close_irr": 15410.0,
+  "historical": {
+    "classification": {
+      "validation": {
+        "n": 116,
+        "accuracy": 0.7327586206896551,
+        "balanced_accuracy": 0.7301242236024845,
+        "macro_precision": 0.723529411764706,
+        "macro_recall": 0.7301242236024845,
+        "macro_f1": 0.7253913707521955,
+        "per_class": {
+          "non_up": {
+            "n": 46,
+            "precision": 0.6470588235294118,
+            "recall": 0.717391304347826,
+            "f1": 0.6804123711340206,
+            "precision_defined": true,
+            "recall_defined": true
+          },
+          "up": {
+            "n": 70,
+            "precision": 0.8,
+            "recall": 0.7428571428571429,
+            "f1": 0.7703703703703704,
+            "precision_defined": true,
+            "recall_defined": true
+          }
+        },
+        "confusion_matrix": [
+          [
+            33,
+            13
+          ],
+          [
+            18,
+            52
+          ]
+        ],
+        "mcc": 0.45360569808887097,
+        "roc_auc": 0.6972049689440993,
+        "brier": 0.21809490694525427,
+        "log_loss": 0.6379419370792646,
+        "reliability": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 14,
+            "mean_p": 0.16683344702635491,
+            "frequency": 0.5
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 32,
+            "mean_p": 0.28914125403389335,
+            "frequency": 0.34375
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 13,
+            "mean_p": 0.5166012117495904,
+            "frequency": 0.46153846153846156
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 31,
+            "mean_p": 0.7224110691778122,
+            "frequency": 0.7741935483870968
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 26,
+            "mean_p": 0.8517904900587522,
+            "frequency": 0.8461538461538461
+          }
+        ]
+      },
+      "test": {
+        "n": 118,
+        "accuracy": 0.7203389830508474,
+        "balanced_accuracy": 0.6901315789473684,
+        "macro_precision": 0.6830852074754514,
+        "macro_recall": 0.6901315789473684,
+        "macro_f1": 0.6860436991050552,
+        "per_class": {
+          "non_up": {
+            "n": 38,
+            "precision": 0.5609756097560976,
+            "recall": 0.6052631578947368,
+            "f1": 0.5822784810126582,
+            "precision_defined": true,
+            "recall_defined": true
+          },
+          "up": {
+            "n": 80,
+            "precision": 0.8051948051948052,
+            "recall": 0.775,
+            "f1": 0.7898089171974523,
+            "precision_defined": true,
+            "recall_defined": true
+          }
+        },
+        "confusion_matrix": [
+          [
+            23,
+            15
+          ],
+          [
+            18,
+            62
+          ]
+        ],
+        "mcc": 0.37315026238347526,
+        "roc_auc": 0.7560855263157894,
+        "brier": 0.18353336154506653,
+        "log_loss": 0.5495588123814215,
+        "reliability": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 8,
+            "mean_p": 0.1668593492358923,
+            "frequency": 0.25
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 19,
+            "mean_p": 0.31234983237166153,
+            "frequency": 0.3684210526315789
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 20,
+            "mean_p": 0.486526557803154,
+            "frequency": 0.65
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 23,
+            "mean_p": 0.714111372180607,
+            "frequency": 0.6956521739130435
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 48,
+            "mean_p": 0.868133415778478,
+            "frequency": 0.875
+          }
+        ]
+      }
+    },
+    "regression": {
+      "validation": {
+        "n": 116,
+        "directional_accuracy": 0.646551724137931,
+        "return_mae": 0.018839158345459215,
+        "return_rmse": 0.02636486983078756,
+        "return_r2": 0.08622761977669313,
+        "price_mae": 108.23963652165564,
+        "price_rmse": 157.80531602357635,
+        "price_r2": 0.9828276595445412,
+        "return_mae_pp": 1.8839158345459215,
+        "return_rmse_pp": 2.636486983078756,
+        "price_mape_pct": 1.9109185431028712,
+        "relative_mae_improvement": 0.13023413718086685
+      },
+      "test": {
+        "n": 118,
+        "directional_accuracy": 0.711864406779661,
+        "return_mae": 0.018259846713452973,
+        "return_rmse": 0.02065254702573197,
+        "return_r2": 0.2362893738075479,
+        "price_mae": 211.56059115034193,
+        "price_rmse": 248.0359452149608,
+        "price_r2": 0.9887506253001177,
+        "return_mae_pp": 1.8259846713452974,
+        "return_rmse_pp": 2.065254702573197,
+        "price_mape_pct": 1.8172856660088215,
+        "relative_mae_improvement": 0.23609350287883157
+      }
+    }
+  },
+  "inference_artifacts": {
+    "classification": {
+      "path": "models/شپنا/inference/classification_xgb.joblib",
+      "bytes": 19889,
+      "sha256": "03c87fc764d5f8068f76691362c27f66b37d0f42d688466f3db6769009473ea6",
+      "n_fit": 587,
+      "n_predictions": 1,
+      "training_seconds": 0.1269694999937201,
+      "prediction_seconds": 0.0018976999999722466
+    },
+    "regression": {
+      "path": "models/شپنا/inference/regression_forest.joblib",
+      "bytes": 37631,
+      "sha256": "e89c82c240b833338979ff11d740197075ef62a942fa0c92cec3cbf572322064",
+      "n_fit": 587,
+      "n_predictions": 1,
+      "training_seconds": 0.1906349000055343,
+      "prediction_seconds": 0.006309799995506182
+    }
+  },
+  "classification_model": "xgb",
+  "regression_model": "forest",
+  "probability_up": 0.794970691204071,
+  "probability_non_up": 0.20502930879592896,
+  "expected_return": 0.009504616170972422,
+  "expected_price_irr": 15556.466135194685,
+  "direction_disagreement": false
+}

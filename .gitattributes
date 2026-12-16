@@ -1,2 +1,9 @@
 * text=auto eol=lf
 *.png binary
+
+# Retain the exact bytes covered by the private snapshot checksums.
+data/processed/** -text
+results/predictions/** -text
+results/metrics/*/forecast.json -text
+frontend/dist/** -text
+dashboard.cmd text eol=crlf
